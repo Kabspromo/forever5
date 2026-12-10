@@ -541,6 +541,7 @@
       .hero-photo img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 35%; }
       .hero-photo figcaption { position: absolute; right: .4rem; bottom: .35rem; left: .4rem; color: #493536; font: italic .72rem var(--serif); text-align: center; }
       .hero { min-height: 100svh; padding-top: 6rem; padding-bottom: 5rem; }
+      .scroll-cue { position: static; bottom: auto; left: auto; width: max-content; max-width: 100%; margin: 1.25rem auto 0; transform: none; text-align: center; line-height: 1.45; }
     }
 
     /* Sci-fi love-letter atmosphere */
@@ -867,18 +868,19 @@
     }
     body { background: #17191e; color: var(--ink); }
     body::before {
+      inset: -2%;
       background:
         radial-gradient(ellipse at 12% 16%, rgba(223, 142, 131, .13), transparent 36rem),
         radial-gradient(ellipse at 83% 30%, rgba(91, 174, 158, .13), transparent 40rem),
         radial-gradient(ellipse at 55% 92%, rgba(220, 184, 132, .1), transparent 36rem),
         linear-gradient(125deg, #171a20, #282126 42%, #182422 78%, #171a20);
-      background-size: 145% 145%, 150% 150%, 160% 160%, 300% 300%;
+      will-change: transform;
       animation: ambientCanvas 34s ease-in-out infinite alternate;
     }
     body::after { display: none; }
-    .cosmic-field { opacity: .2; }
+    .cosmic-field { display: none; }
     main { background: transparent; }
-    .section { padding: 3.75rem 1rem; background: transparent !important; }
+    .section { padding: 3.25rem 1rem; background: transparent !important; }
     .hero.section { min-height: 100svh; padding: 6.5rem 1rem 3rem; }
     .finale.section { min-height: 82svh; padding: 5rem 1rem; }
     .section-intro { margin-bottom: 1rem; }
@@ -898,16 +900,16 @@
     .opening { background: #17191e; }
     .opening-video { filter: brightness(.58) saturate(.82); }
     @keyframes ambientCanvas {
-      from { background-position: 0 0, 100% 0, 40% 100%, 0 50%; }
-      to { background-position: 100% 60%, 0 100%, 70% 0, 100% 50%; }
+      from { transform: translate3d(-1%, 0, 0) scale(1.02); }
+      to { transform: translate3d(1%, 0, 0) scale(1.05); }
     }
     @media (min-width: 680px) {
-      .section { padding: 5rem 1.5rem; }
+      .section { padding: 4.25rem 1.5rem; }
       .hero.section { padding: 7rem 2rem 3.5rem; }
       .finale.section { padding: 5.5rem 2rem; }
     }
     @media (min-width: 1000px) {
-      .section { padding: 5.5rem 2rem; }
+      .section { padding: 4.75rem 2rem; }
     }
     @media (prefers-reduced-motion: reduce) {
       body::before { animation: none; }
@@ -922,7 +924,7 @@
   <a class="skip-link" href="#main">Skip to the story</a>
 
   <div class="opening" id="opening" aria-label="A birthday story for Forever5">
-    <video class="opening-video" id="openingVideo" muted loop playsinline webkit-playsinline preload="auto" poster="assets/forever5-portrait.jpeg" aria-hidden="true" tabindex="-1">
+    <video class="opening-video" id="openingVideo" muted loop playsinline webkit-playsinline preload="metadata" poster="assets/forever5-portrait.jpeg" aria-hidden="true" tabindex="-1">
       <source src="assets/opening.mp4" type="video/mp4">
     </video>
     <div class="opening-content">
@@ -959,7 +961,7 @@
       <div class="hero-inner" data-reveal>
         <p class="eyebrow">For you, from KABS</p>
         <h1>Happy birthday<em>to my forever.</em></h1>
-        <p class="hero-copy">I used to think the biggest moments would announce themselves. Ours began quietly: a name on a screen, a conversation I wanted to keep having, and the slow, startling realization that my heart had made room for you.</p>
+        <p class="hero-copy">I never knew one hello on a screen could change so much. Then we kept talking, and little by little you became the person I wanted to tell everything.</p>
         <div class="hero-actions">
           <a class="button" href="#beginning">Remember with me <span aria-hidden="true">↓</span></a>
           <button class="button ghost" type="button" data-secret="If I could give you one thing today, it would be the chance to see yourself for one minute through my eyes: the person I admire, the person I miss, the person I keep choosing.">There’s something I need you to know <span aria-hidden="true">♡</span></button>
@@ -1009,7 +1011,7 @@
           <div><p class="eyebrow">A little interlude · my camera roll favorites</p><h2>The things I<br><span class="script">keep replaying.</span></h2></div>
           <p class="reel-hint">Swipe slowly. Stay on your favorite. <span aria-hidden="true">→</span></p>
         </div>
-        <p class="section-intro" data-reveal>Not the posed version of you. The real you: the smile that gets there before the words, the dance you do when you forget anyone is watching, the laugh that makes me laugh too.</p>
+        <p class="section-intro" data-reveal>I love the real you: the smile that gets there before the words, the dance you do when you forget anyone is watching, and the laugh that always gets me laughing too.</p>
         <div class="memory-reel" role="list" aria-label="Favorite Forever5 photo and video memories" tabindex="0">
           <figure class="reel-card" role="listitem" data-reveal>
             <img src="assets/forever5-portrait.jpeg" alt="Forever5 smiling warmly">
@@ -1017,7 +1019,7 @@
           </figure>
           <figure class="reel-card reel-dance reel-portrait-video" role="listitem" data-reveal aria-label="Forever5's message about the family we hope to have">
             <div class="reel-portrait-video-media">
-              <video muted playsinline preload="metadata" aria-label="Forever5 talking about Kabs being the father of her kids">
+              <video muted playsinline preload="none" aria-label="Forever5 talking about Kabs being the father of her kids">
                 <source src="assets/kids.mp4" type="video/mp4">
                 Your browser does not support video playback.
               </video>
@@ -1026,7 +1028,7 @@
           </figure>
           <figure class="reel-card reel-laugh reel-portrait-video" role="listitem" data-reveal aria-label="Forever5's words: For you, my love, I will not stop loving you.">
             <div class="reel-portrait-video-media">
-              <video muted playsinline preload="metadata" aria-label="Forever5's confession video">
+              <video muted playsinline preload="none" aria-label="Forever5's confession video">
                 <source src="assets/confesssion.mp4" type="video/mp4">
                 Your browser does not support video playback.
               </video>
@@ -1035,7 +1037,7 @@
           </figure>
           <figure class="reel-card reel-welcome reel-portrait-video" role="listitem" data-reveal aria-label="Forever5's words: Yes, he can say that again. I am his new lover for life.">
             <div class="reel-portrait-video-media">
-              <video muted playsinline preload="metadata" aria-label="Forever5's forever video">
+              <video muted playsinline preload="none" aria-label="Forever5's forever video">
                 <source src="assets/forever.mp4" type="video/mp4">
                 Your browser does not support video playback.
               </video>
@@ -1044,7 +1046,7 @@
           </figure>
           <figure class="reel-card reel-lion reel-portrait-video" role="listitem" data-reveal aria-label="Video memory of Forever5 being playful and funny">
             <div class="reel-portrait-video-media">
-              <video muted playsinline preload="metadata" aria-label="Forever5 being playful and funny">
+              <video muted playsinline preload="none" aria-label="Forever5 being playful and funny">
                 <source src="assets/lion.mp4" type="video/mp4">
                 Your browser does not support video playback.
               </video>
@@ -1052,7 +1054,7 @@
             <figcaption><span class="reel-tag">Your beautifully chaotic side</span><strong>How are you this funny and this pretty?</strong><span>You have me laughing at your wild side, then somehow look like the prettiest person in the room. I love every bit of you.</span></figcaption>
           </figure>
         </div>
-        <p class="reel-note" data-reveal>Your smile. Your aura. Your humor. Your generous heart. The way you show up. I love the whole person—not only the moments we capture, but the woman behind them.</p>
+        <p class="reel-note" data-reveal>Your smile, your humor, your generous heart, the way you show up. I love all of you, not just the moments we capture, but the woman I get to know every day.</p>
       </div>
     </section>
 
@@ -1066,7 +1068,7 @@
         <div class="memory-reel tiktok-replies-grid" role="list" aria-label="Forever5's TikTok replies to Kabs' comments" tabindex="0">
           <figure class="reel-card reel-portrait-video" role="listitem" data-reveal aria-label="TikTok reply memory one">
             <div class="reel-portrait-video-media">
-              <video muted playsinline preload="metadata" aria-label="TikTok reply from Forever5, memory one">
+              <video muted playsinline preload="none" aria-label="TikTok reply from Forever5, memory one">
                 <source src="assets/love1.mp4" type="video/mp4">
                 Your browser does not support video playback.
               </video>
@@ -1075,7 +1077,7 @@
           </figure>
           <figure class="reel-card reel-portrait-video" role="listitem" data-reveal aria-label="TikTok reply memory two">
             <div class="reel-portrait-video-media">
-              <video muted playsinline preload="metadata" aria-label="TikTok reply from Forever5, memory two">
+              <video muted playsinline preload="none" aria-label="TikTok reply from Forever5, memory two">
                 <source src="assets/love2.mp4" type="video/mp4">
                 Your browser does not support video playback.
               </video>
@@ -1084,7 +1086,7 @@
           </figure>
           <figure class="reel-card reel-portrait-video" role="listitem" data-reveal aria-label="TikTok reply memory three">
             <div class="reel-portrait-video-media">
-              <video muted playsinline preload="metadata" aria-label="TikTok reply from Forever5, memory three">
+              <video muted playsinline preload="none" aria-label="TikTok reply from Forever5, memory three">
                 <source src="assets/love3.mp4" type="video/mp4">
                 Your browser does not support video playback.
               </video>
@@ -1132,19 +1134,18 @@
 
     <section class="section" id="timeline">
       <div class="wrap">
-        <div class="center" data-reveal><p class="eyebrow">03 / Evidence of us</p><h2>The years in<br><span class="script">little, irreplaceable pieces.</span></h2>
-          <p class="section-intro">A few mile-markers on a road that belongs to us. The dates can be filled in; the feeling is already here.</p></div>
+        <div class="center" data-reveal><p class="eyebrow">03 / Our story</p><h2>The years in<br><span class="script">little, irreplaceable pieces.</span></h2>
+          <p class="section-intro">I may forget which little moment came first, but I’ll never forget how lucky I felt when I realized I had found you.</p></div>
         <div class="timeline">
           <article class="moment" data-reveal><time>Our first chapter</time><h3>The live I stayed for</h3><p>I came across you on TikTok. I left with a new name in my thoughts and no idea what that hello would set in motion.</p></article>
           <article class="moment" data-reveal><time>The days that followed</time><h3>Strangers became my safe place</h3><p>More talks, more laughter, more reasons to check my phone. A friendship grew strong enough to hold something deeper.</p></article>
-          <article class="moment" data-reveal><time>2023 / 2024 · write in your date</time><h3>When we became “us”</h3><p>Somewhere in these years, we chose to call this love. Add your real anniversary here—the day deserves to be named.</p></article>
+          <article class="moment" data-reveal><time>When friendship became love</time><h3>When we became “us”</h3><p>Somewhere between all those talks, friendship became a love I’m grateful for every day.</p></article>
           <article class="moment" data-reveal><time>Our everyday forever</time><h3>Lives, games & little rituals</h3><p>Cheering each other on, playing side by side, building a language of jokes and moments that only we could fully understand.</p></article>
           <article class="moment" data-reveal><time>Through the hard parts, too</time><h3>Love that stayed present</h3><p>You were there for more than my good days. I hope you know I see what that cost you, and how much your care has meant.</p></article>
           <article class="moment" data-reveal><time>The first time, face to face</time><h3>A screen could never hold all of you</h3><p>Then there was your real voice, your real laugh, the simple wonder of sharing the same place. Some moments make the distance disappear.</p></article>
-          <article class="moment" data-reveal><time>This year · Uganda</time><h3>Our worlds met</h3><p>Your TikTok family, Maya, Swab, your family, Chef Godwin’s meal, the beach, swimming, the trips, the laughter. I got to see more of the world you come from—and love you in it.</p></article>
+          <article class="moment" data-reveal><time>This year · Uganda</time><h3>Our worlds met</h3><p>I met Maya and Swab, spent time with your family, shared Chef Godwin’s meal, and laughed with you by the water. I got to see more of your world, and I loved being there with you.</p></article>
           <article class="moment" data-reveal><time>Your birthday · today</time><h3>A pause to celebrate you</h3><p>Today I get to say what the busy days sometimes swallow: knowing you is one of the great gifts of my life.</p></article>
         </div>
-        <p class="timeline-note">Replace the year and anniversary date with your real ones. The timeline is meant to sound like you—not guess for you.</p>
         <div class="level-up" aria-labelledby="level-up-title">
           <div class="level-up-heading" data-reveal>
             <p class="eyebrow">A little snapshot of us</p>
@@ -1155,7 +1156,7 @@
             <article class="level-up-card" data-reveal>
               <div class="level-up-content">
                 <div class="level-up-media">
-                  <video class="level-up-video" muted playsinline preload="metadata" aria-label="A memory of Kabs and Forever5 having the same following">
+                  <video class="level-up-video" muted playsinline preload="none" aria-label="A memory of Kabs and Forever5 having the same following">
                     <source src="assets/twin1.mp4" type="video/mp4">
                     Your browser does not support video playback.
                   </video>
@@ -1170,7 +1171,7 @@
             <article class="level-up-card" data-reveal>
               <div class="level-up-content">
                 <div class="level-up-media">
-                  <video class="level-up-video" muted playsinline preload="metadata" aria-label="Kabs leveling up on Forever5">
+                  <video class="level-up-video" muted playsinline preload="none" aria-label="Kabs leveling up on Forever5">
                     <source src="assets/twin2.mp4" type="video/mp4">
                     Your browser does not support video playback.
                   </video>
@@ -1185,7 +1186,7 @@
             <article class="level-up-card" data-reveal>
               <div class="level-up-content">
                 <div class="level-up-media">
-                  <video class="level-up-video" muted playsinline preload="metadata" aria-label="Forever5 leveling up on Kabs">
+                  <video class="level-up-video" muted playsinline preload="none" aria-label="Forever5 leveling up on Kabs">
                     <source src="assets/twin3.mp4" type="video/mp4">
                     Your browser does not support video playback.
                   </video>
@@ -1440,7 +1441,7 @@ Happy Birthday, my Forever5.
 
     <section class="section uganda" id="uganda">
       <div class="wrap">
-        <div class="quote-block" data-reveal>“I went back to my life. But I came back carrying a little more of yours—and loving you more for letting me see it.”</div>
+        <div class="quote-block" data-reveal>“I went back to my life, but I carried a little more of yours with me. Thank you for letting me see it and love it.”</div>
         <div class="travel-confession" data-reveal>
           <p class="eyebrow">My favorite travel companion</p>
           <blockquote>Of all the places this world could take me, my favorite part is getting there with you. You make unfamiliar roads feel like stories waiting for us, and every beautiful view better because I get to share it with you. You’re the best travel buddy I could ever wish for: my hand to hold on the long way, my favorite person in every photograph, and the one who makes anywhere feel more like home. Wherever we go next, I want to find it with you.</blockquote>
@@ -1461,7 +1462,7 @@ Happy Birthday, my Forever5.
           </figure>
           <figure class="reel-card reel-portrait-video" role="listitem" data-reveal aria-label="Travel video memory from last year">
             <div class="reel-portrait-video-media">
-              <video muted playsinline preload="metadata" aria-label="Travel memories from last year">
+              <video muted playsinline preload="none" aria-label="Travel memories from last year">
                 <source src="assets/birthday-last-year.mp4" type="video/mp4">
                 Your browser does not support video playback.
               </video>
@@ -1470,7 +1471,7 @@ Happy Birthday, my Forever5.
           </figure>
           <figure class="reel-card reel-portrait-video" role="listitem" data-reveal aria-label="Travel video memory with Forever5">
             <div class="reel-portrait-video-media">
-              <video muted playsinline preload="metadata" aria-label="A travel memory with Forever5">
+              <video muted playsinline preload="none" aria-label="A travel memory with Forever5">
                 <source src="assets/travel.mp4" type="video/mp4">
                 Your browser does not support video playback.
               </video>
@@ -1487,7 +1488,7 @@ Happy Birthday, my Forever5.
         <div class="appreciation-box" data-reveal>
           <p>You have been my cheerleader in the highs and my gentle reminder that I’m not alone in the lows. You showed up in our games, our lives, our talks, and all the ordinary days in between.</p>
           <p>You are not only someone I love; you are someone I respect, admire, and thank God for. I hope you feel cared for with the same tenderness you have given me.</p>
-          <div class="blessing"><span>✦ <b>May you feel celebrated</b>—not only today, but in the little moments all year.</span><span>✧ <b>May your dreams find room</b> to grow, and your heart stay light.</span><span>♡ <b>May good people and good things</b> keep finding their way to you.</span><span>☼ <b>May we keep making memories</b> with honesty, joy, and love.</span></div>
+          <div class="blessing"><span>✦ <b>May you feel celebrated</b> today and in all the little moments this year.</span><span>✧ <b>May your dreams find room</b> to grow, and your heart stay light.</span><span>♡ <b>May good people and good things</b> keep finding their way to you.</span><span>☼ <b>May we keep making memories</b> with honesty, joy, and love.</span></div>
         </div>
         <div class="center" style="margin-top:3rem" data-reveal><p class="eyebrow">A few tiny truths</p><h3>Tap one. I saved these for you.</h3></div>
         <div class="secret-row">
@@ -1503,15 +1504,15 @@ Happy Birthday, my Forever5.
         <div class="final-heart" aria-hidden="true">♥</div>
         <p class="eyebrow">One last thing, my love</p>
         <h2>Happy Birthday,<br><span class="script">Forever5.</span></h2>
-        <p>Thank you for every moment, every memory, every season. You let me into your days and into the world of people you love. You stood with me when life was bright and when I didn't have the right words. I carry our first conversations, the sound of your laughter, and Uganda’s sunlit days as proof that a life can become more beautiful than you expected.</p>
-        <p>On your birthday, I hope love finds you from every direction. May this year be gentle with your heart, generous with its joy, and full of reasons to be proud of the woman you are becoming. I hope I get to keep learning you, laughing with you, and earning the privilege of standing beside you.</p>
-        <p class="script">I love you—not only for the memories we have, but for the life still waiting for us to make.</p>
-        <div class="signature">From one hello to all the days still ahead.<br>Happy birthday, my love. Always in your corner.<br><span>KABS</span></div>
+        <p>Forever5, I still think about how lucky I am that one hello brought you into my life. Thank you for the way you love me, the way you show up, and the way you make even ordinary days worth remembering. Every trip, every laugh, every quiet moment with you has become part of the life I treasure.</p>
+        <p>For your birthday, I hope you feel as loved as you make me feel. I wish you peace, joy, good health, and room for every dream you carry. I’ll be right here, cheering you on, laughing with you, and choosing you.</p>
+        <p class="script">I love you for who you are and for the life we’re still building together. Nkwagala nnyo, my love.</p>
+        <div class="signature">From our first hello to every day ahead.<br>Happy birthday, my love. I’m always in your corner.<br><span>KABS</span></div>
       </div>
     </section>
   </main>
 
-  <footer>Made with love by KABS, for Forever5 <span aria-hidden="true">♡</span> · P.S. KABS left one last letter tucked near the beginning. Look for the little wax seal.</footer>
+  <footer>All my love, KABS <span aria-hidden="true">♡</span> · I left one last letter for you near the beginning. Look for the little seal.</footer>
 
   <dialog class="video-lightbox" id="videoLightbox" aria-label="Memory video player">
     <button class="video-lightbox-close" id="closeVideoLightbox" type="button" aria-label="Close video">×</button>
@@ -1638,6 +1639,17 @@ Happy Birthday, my Forever5.
     const videoLightbox = document.getElementById("videoLightbox");
     const videoLightboxPlayer = document.getElementById("videoLightboxPlayer");
     const closeVideoLightbox = document.getElementById("closeVideoLightbox");
+    const videoPreviewObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        const previewVideo = entry.target.querySelector("video");
+        if (previewVideo && previewVideo.readyState < 1) {
+          previewVideo.preload = "metadata";
+          previewVideo.load();
+        }
+        observer.unobserve(entry.target);
+      });
+    }, { rootMargin: "420px 160px" });
     document.querySelectorAll(".memory-reel video, .level-up-grid video").forEach((video) => {
       const label = video.getAttribute("aria-label") || "video memory";
       const preview = document.createElement("button");
@@ -1653,7 +1665,7 @@ Happy Birthday, my Forever5.
       video.loop = false;
       video.removeAttribute("poster");
       video.setAttribute("aria-hidden", "true");
-      video.preload = "metadata";
+      video.preload = "none";
       video.replaceWith(preview);
       preview.append(video, playIcon);
 
@@ -1668,6 +1680,7 @@ Happy Birthday, my Forever5.
       video.addEventListener("loadedmetadata", showPreviewFrame, { once: true });
       video.addEventListener("error", () => preview.classList.add("is-unavailable"), { once: true });
       if (video.readyState >= 1) showPreviewFrame();
+      else videoPreviewObserver.observe(preview);
 
       preview.addEventListener("click", () => {
         const source = video.querySelector("source");
