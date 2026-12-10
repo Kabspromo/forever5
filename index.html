@@ -1,0 +1,1731 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#160f1c">
+  <meta name="author" content="KABS">
+  <meta name="description" content="A birthday love story for Forever5 — from one TikTok hello to a life held together by love, family, and memory.">
+  <title>For Forever5 — The things I want you to know</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: dark;
+      --ink: #fff8f5;
+      --muted: #d7c3ca;
+      --rose: #ee9eae;
+      --rose-bright: #ffc0ca;
+      --gold: #f0d4a0;
+      --plum: #211522;
+      --panel: rgba(255, 242, 240, .065);
+      --line: rgba(255, 226, 225, .17);
+      --serif: "Playfair Display", Georgia, serif;
+      --sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 5.5rem; }
+    body {
+      margin: 0;
+      background: #160f1c;
+      color: var(--ink);
+      font-family: var(--sans);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+    body::before {
+      position: fixed;
+      z-index: -2;
+      inset: 0;
+      content: "";
+      background:
+        radial-gradient(ellipse at 82% 12%, rgba(147, 76, 115, .26), transparent 37rem),
+        radial-gradient(ellipse at 8% 52%, rgba(101, 65, 107, .18), transparent 35rem),
+        linear-gradient(160deg, #160f1c, #241520 48%, #160f1c);
+    }
+    button, audio { font: inherit; }
+    button { color: inherit; }
+    a { color: inherit; }
+    ::selection { background: rgba(238, 158, 174, .38); }
+    .skip-link {
+      position: fixed; top: .75rem; left: .75rem; z-index: 1000;
+      padding: .7rem 1rem; border-radius: 999px; background: white; color: #241520;
+      transform: translateY(-180%);
+    }
+    .skip-link:focus { transform: none; }
+    .topbar {
+      position: fixed; z-index: 10; inset: 0 0 auto; display: flex; align-items: center;
+      justify-content: space-between; padding: .85rem 1.15rem; border-bottom: 1px solid transparent;
+      transition: background .3s ease, border-color .3s ease;
+    }
+    .topbar.scrolled { background: rgba(22, 15, 28, .82); border-color: var(--line); backdrop-filter: blur(18px); }
+    .brand { text-decoration: none; font-family: var(--serif); font-size: 1.12rem; letter-spacing: .04em; }
+    .brand span { color: var(--rose-bright); }
+    .nav-links { display: none; gap: 1.35rem; align-items: center; }
+    .nav-links a { color: var(--muted); font-size: .79rem; text-decoration: none; }
+    .nav-links a:hover, .nav-links a:focus-visible { color: var(--rose-bright); }
+    .music-dock {
+      position: fixed; z-index: 11; right: 1rem; bottom: max(1rem, env(safe-area-inset-bottom));
+      display: flex; align-items: center; gap: .55rem; padding: .55rem .75rem;
+      border: 1px solid var(--line); border-radius: 999px; background: rgba(32, 20, 33, .85);
+      backdrop-filter: blur(14px); box-shadow: 0 12px 35px #0e091277;
+    }
+    .music-dock button { width: 2.45rem; height: 2.45rem; border: 0; border-radius: 50%; background: var(--rose); color: #301b27; cursor: pointer; }
+    .music-dock span { max-width: 7rem; font-size: .72rem; color: var(--muted); line-height: 1.2; }
+    main { overflow: hidden; }
+    .section { position: relative; padding: 6rem 1.25rem; }
+    .wrap { width: min(100%, 70rem); margin-inline: auto; }
+    .eyebrow { color: var(--gold); font-size: .69rem; letter-spacing: .2em; text-transform: uppercase; }
+    h1, h2, h3, p { margin-top: 0; }
+    h1, h2, h3 { font-family: var(--serif); font-weight: 400; line-height: 1.14; }
+    h2 { margin-bottom: 1.15rem; font-size: clamp(2.2rem, 8vw, 4.5rem); letter-spacing: -.035em; }
+    h3 { font-size: 1.55rem; }
+    .section-intro { max-width: 39rem; color: var(--muted); font-size: 1rem; }
+    .center { text-align: center; }
+    .center .section-intro { margin-inline: auto; }
+    .script { color: var(--rose-bright); font-family: var(--serif); font-style: italic; }
+    .button {
+      display: inline-flex; min-height: 3.25rem; align-items: center; justify-content: center; gap: .65rem;
+      padding: .8rem 1.3rem; border: 1px solid rgba(255, 224, 222, .35); border-radius: 999px;
+      background: linear-gradient(135deg, #f3b4be, #e994a7); color: #321d29; text-decoration: none;
+      font-weight: 700; font-size: .9rem; cursor: pointer; box-shadow: 0 10px 35px #e994a72b;
+      transition: transform .25s ease, box-shadow .25s ease;
+    }
+    .button:hover { transform: translateY(-2px); box-shadow: 0 15px 40px #e994a747; }
+    .button.ghost { background: transparent; color: var(--ink); box-shadow: none; }
+    :focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+
+    /* A soft cinematic reveal; the page remains reachable if motion is reduced. */
+    .opening {
+      position: fixed; z-index: 100; inset: 0; display: grid; place-items: center;
+      background: radial-gradient(ellipse at center, #44263a, #160f1c 70%);
+      transition: opacity 1s ease, visibility 1s ease;
+    }
+    .opening-video {
+      position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 38%;
+    }
+    .opening-content { position: absolute; inset: auto 0 max(1.1rem, env(safe-area-inset-bottom)); text-align: center; padding: 1rem 1.5rem; }
+    .opening-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .65rem; }
+    .opening-audio { min-height: 2.8rem; padding: .55rem .9rem; border: 1px solid #fff4e88a; border-radius: 999px; background: #21181a99; color: #fff7f0; font-size: .78rem; cursor: pointer; backdrop-filter: blur(8px); }
+    .video-status { display: none; margin-top: .5rem; color: #fff0e5; font-size: .72rem; text-shadow: 0 1px 5px #000; }
+    .video-status.visible { display: block; }
+    .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+    .opening::before, .opening::after {
+      position: absolute; width: min(88vw, 35rem); aspect-ratio: 1; border: 1px solid #f6bdc633;
+      border-radius: 50%; content: ""; animation: breathe 3s ease-in-out infinite;
+    }
+    .opening::after { width: min(67vw, 26rem); animation-delay: .6s; }
+    .opening-content { position: relative; z-index: 1; text-align: center; padding: 1.5rem; }
+    .opening-heart { display: block; color: var(--rose-bright); font-size: 4.2rem; animation: heartBeat 1.8s ease-in-out infinite; }
+    .opening h1 { margin: .25rem 0 .45rem; font-size: clamp(2.7rem, 10vw, 5rem); }
+    .opening p { color: var(--muted); }
+    .opening.is-gone { visibility: hidden; opacity: 0; pointer-events: none; }
+    .hero {
+      min-height: 100svh; display: grid; align-items: center; padding: 7.5rem 1.35rem 4rem;
+      background:
+        linear-gradient(180deg, #160f1c1c 0%, #160f1c48 58%, #160f1c 100%),
+        radial-gradient(ellipse at 50% 31%, #9a526c55, transparent 56%),
+        radial-gradient(ellipse at 82% 56%, #f1c99021, transparent 33%);
+    }
+    .hero-inner { width: min(100%, 58rem); margin-inline: auto; text-align: center; }
+    .hero .eyebrow { margin-bottom: 1rem; }
+    .hero h1 { margin: 0 auto 1.1rem; font-size: clamp(3.2rem, 13vw, 7.2rem); letter-spacing: -.06em; }
+    .hero h1 em { display: block; color: var(--rose-bright); font-weight: 400; }
+    .hero-copy { max-width: 34rem; margin: 0 auto 1.8rem; color: #f1dfe2; font-size: clamp(1rem, 3.6vw, 1.2rem); }
+    .hero-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; }
+    .hero-note { margin: 3rem auto 0; color: #d2b9c3; font-family: var(--serif); font-style: italic; }
+    .hero-photo { position: relative; display: none; }
+    .wax-seal {
+      position: absolute; z-index: 2; top: -.75rem; right: -.75rem; display: grid;
+      width: 2.45rem; height: 2.45rem; place-items: center; border: 2px solid #f2d5a5;
+      border-radius: 50%; background: #933d48; color: #ffe8c7; font: 1rem var(--serif);
+      box-shadow: 0 3px 12px #25161955; cursor: pointer; transform: rotate(9deg);
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+    .wax-seal:hover { transform: rotate(0) scale(1.12); box-shadow: 0 5px 18px #25161980; }
+    #replay { overflow: hidden; background: #e8dacb; }
+    .replay-heading { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: .75rem; }
+    .reel-hint { margin: 0 0 1.3rem; color: #896f65; font-size: .68rem; letter-spacing: .12em; text-transform: uppercase; }
+    .memory-reel {
+      display: grid; grid-auto-columns: min(78vw, 19rem); grid-auto-flow: column; gap: 1rem;
+      margin: 1.8rem -1.25rem 0; padding: .8rem 1.25rem 1.5rem; overflow-x: auto;
+      overscroll-behavior-inline: contain; scroll-snap-type: x mandatory; scrollbar-color: #aa756b55 transparent;
+      -webkit-overflow-scrolling: touch;
+    }
+    .memory-reel:focus-visible { outline-offset: -2px; }
+    .reel-card {
+      position: relative; min-height: 26rem; margin: 0; overflow: hidden; scroll-snap-align: center;
+      border: 1px solid #73584a38; border-radius: .2rem; background: #392b31;
+      box-shadow: 0 1rem 2rem #46332c21;
+    }
+    .reel-card > img, .reel-scene { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .reel-card > img { object-fit: cover; object-position: center 32%; }
+    .reel-card::after { position: absolute; inset: 30% 0 0; content: ""; background: linear-gradient(transparent, #20171bd9); pointer-events: none; }
+    .reel-card figcaption { position: absolute; z-index: 1; right: 1rem; bottom: 1.15rem; left: 1rem; color: #fff7f0; }
+    .reel-card figcaption strong { display: block; margin-bottom: .35rem; font: 1.55rem/1.12 var(--serif); }
+    .reel-card figcaption span { display: block; color: #f0dfd6; font-size: .78rem; line-height: 1.45; }
+    .reel-tag { display: inline-block !important; margin-bottom: .55rem; color: #f0cf9f !important; font-size: .59rem !important; letter-spacing: .15em; text-transform: uppercase; }
+    .reel-scene { display: grid; place-items: center; }
+    .reel-scene::before, .reel-scene::after { position: absolute; content: ""; }
+    .reel-dance .reel-scene { background: radial-gradient(ellipse at 50% 34%, #f6bf9a30, transparent 26%), linear-gradient(145deg, #6e4257, #291e2a 65%); }
+    .reel-dance .reel-scene::before { width: 9rem; height: 15rem; border-radius: 48% 48% 35% 35%; background: linear-gradient(90deg, transparent 34%, #dfaa8d 35% 65%, transparent 66%); opacity: .8; transform: rotate(-11deg); filter: drop-shadow(2rem 1.2rem 0 #e9b08b50); }
+    .reel-laugh .reel-scene { background: radial-gradient(circle at 54% 40%, #f6d5aa 0 10%, transparent 10.5%), radial-gradient(ellipse at 50% 43%, #d78c81 0 22%, transparent 22.5%), linear-gradient(145deg, #c08278, #463044 65%); }
+    .reel-welcome .reel-scene { background: radial-gradient(ellipse at 75% 30%, #e9bd7a70, transparent 20%), linear-gradient(145deg, #697260, #3e4b46 58%, #28262b); }
+    .reel-support .reel-scene { background: radial-gradient(ellipse at 50% 45%, #eac39a40, transparent 30%), linear-gradient(135deg, #71515b, #31252d 68%); }
+    .reel-warmth { background: linear-gradient(145deg, #dfc5a5, #8b5c5b 52%, #42313a); }
+    .reel-support .reel-scene::before { width: 5rem; height: 5rem; border: 1px solid #f3cfaa66; border-radius: 50%; box-shadow: 0 0 4rem #efc69544; }
+    .reel-note { max-width: 46rem; margin: 1.2rem auto 0; color: #503c3b; font: italic clamp(1.4rem, 4vw, 2rem)/1.45 var(--serif); text-align: center; }
+    @media (min-width: 760px) {
+      .memory-reel { grid-auto-columns: minmax(0, 1fr); grid-auto-flow: unset; grid-template-columns: repeat(5, minmax(0, 1fr)); margin-inline: 0; padding-inline: 0; overflow: visible; }
+      .reel-card { min-height: 25rem; }
+      .reel-card:nth-child(even) { margin-top: 2rem; }
+      .reel-card figcaption strong { font-size: 1.3rem; }
+    }
+    .floating { position: absolute; color: #f4a8ba; opacity: .46; pointer-events: none; animation: drift 9s ease-in-out infinite; }
+    .float-one { top: 21%; left: 9%; font-size: 1.4rem; }
+    .float-two { top: 32%; right: 10%; font-size: 1rem; animation-delay: -3s; }
+    .float-three { bottom: 20%; left: 17%; font-size: 1.1rem; animation-delay: -5s; }
+    .scroll-cue { position: absolute; bottom: 1.25rem; left: 50%; color: var(--muted); font-size: .72rem; letter-spacing: .12em; transform: translateX(-50%); }
+
+    .story-frame {
+      position: relative; min-height: 29rem; margin-top: 2rem; overflow: hidden;
+      border: 1px solid var(--line); border-radius: 1.6rem;
+      background:
+        radial-gradient(ellipse at 50% 74%, #d7937e3b, transparent 29%),
+        linear-gradient(180deg, #1a1830 0%, #302036 56%, #422a36 100%);
+      box-shadow: 0 25px 70px #08050b50;
+    }
+    .story-frame::before { position: absolute; top: 12%; right: 15%; width: 3.6rem; height: 3.6rem; content: ""; border-radius: 50%; background: #f1d4ab; box-shadow: 0 0 60px #efc999aa; }
+    .window { position: absolute; top: 14%; left: 8%; width: 38%; height: 42%; border: 7px solid #29202b; border-radius: .4rem; background: linear-gradient(180deg, #222b4a 0%, #a36272 66%, #f0bb9b 100%); box-shadow: 0 0 0 1px #ffffff20; }
+    .window::before, .window::after { position: absolute; content: ""; background: #29202b; }
+    .window::before { top: 50%; left: 0; right: 0; height: 4px; }
+    .window::after { left: 50%; top: 0; bottom: 0; width: 4px; }
+    .room-floor { position: absolute; bottom: 0; left: 0; width: 100%; height: 34%; background: linear-gradient(180deg, #432c39, #211824); }
+    .person { position: absolute; bottom: 17%; left: 50%; width: 5.2rem; height: 8.5rem; transform: translateX(-50%); }
+    .person::before { position: absolute; top: 0; left: 50%; width: 2.25rem; height: 2.25rem; border-radius: 50%; background: #d1a093; content: ""; transform: translateX(-50%); }
+    .person::after { position: absolute; top: 2rem; left: 50%; width: 5rem; height: 6.5rem; border-radius: 2.3rem 2.3rem .6rem .6rem; background: linear-gradient(120deg, #4a3041, #241d2a); content: ""; transform: translateX(-50%); }
+    .phone-glow { position: absolute; z-index: 1; bottom: 24%; left: calc(50% + 1.15rem); width: .32rem; height: .6rem; border-radius: 50%; background: #ffd9df; box-shadow: 0 0 1.3rem .55rem #ffc1d566; }
+    .scene-caption { position: absolute; right: 1.2rem; bottom: 1.1rem; left: 1.2rem; z-index: 2; text-align: center; }
+    .scene-caption p { margin-bottom: .35rem; color: #f3e5e6; }
+    .scene-caption small { color: #dec7d0; }
+    .fate-card {
+      position: relative; margin: -1.5rem auto 0; width: min(90%, 28rem); z-index: 2; padding: 1.15rem;
+      border: 1px solid #f4bdc55c; border-radius: 1rem; background: #3b2637e8;
+      box-shadow: 0 18px 55px #0b07108c; text-align: center; transform: rotate(-1deg);
+    }
+    .fate-card strong { display: block; color: var(--rose-bright); font-family: var(--serif); font-size: 1.45rem; font-weight: 400; }
+    .fate-card span { font-size: .78rem; color: var(--muted); }
+    .path-line { width: 2px; height: 3rem; margin: 0 auto; background: linear-gradient(var(--rose), transparent); }
+
+    .quote-block { max-width: 46rem; margin: 3.5rem auto 0; padding: 1.5rem; border-block: 1px solid var(--line); color: #f2dfe2; font: italic clamp(1.3rem, 4.8vw, 2rem)/1.4 var(--serif); text-align: center; }
+    .cards { display: grid; gap: 1rem; margin-top: 2.1rem; }
+    .card { padding: 1.2rem; border: 1px solid var(--line); border-radius: 1.15rem; background: var(--panel); backdrop-filter: blur(10px); }
+    .card-icon { color: var(--rose-bright); font-size: 1.3rem; }
+    .card h3 { margin: .6rem 0 .5rem; }
+    .card p { margin-bottom: 0; color: var(--muted); font-size: .91rem; }
+    .mvp { margin-top: 2rem; padding: 1.3rem; border-radius: 1.2rem; background: linear-gradient(110deg, #f0c79720, #ed9eae20); text-align: center; }
+    .mvp strong { display: block; color: var(--gold); font: 1.5rem var(--serif); }
+    .timeline { position: relative; display: grid; gap: 1rem; margin-top: 2.5rem; }
+    .timeline::before { position: absolute; top: .7rem; bottom: .7rem; left: .42rem; width: 1px; content: ""; background: linear-gradient(var(--rose), #f0d4a033); }
+    .moment { position: relative; padding: .15rem 0 .8rem 2rem; }
+    .moment::before { position: absolute; top: .45rem; left: 0; width: .86rem; height: .86rem; border: 2px solid var(--rose); border-radius: 50%; background: #211522; content: ""; box-shadow: 0 0 1rem #ed9eae60; }
+    .moment time { color: var(--gold); font-size: .7rem; letter-spacing: .14em; text-transform: uppercase; }
+    .moment h3 { margin: .25rem 0; font-size: 1.35rem; }
+    .moment p { margin: 0; color: var(--muted); font-size: .88rem; }
+    .timeline-note { margin-top: 1rem; padding: .85rem 1rem; border-left: 2px solid var(--rose); color: var(--muted); font-size: .82rem; }
+
+    .letters-grid { display: grid; gap: .8rem; margin-top: 2rem; }
+    .letter-button {
+      position: relative; display: flex; min-height: 5.4rem; align-items: center; gap: 1rem; padding: 1rem;
+      border: 1px solid var(--line); border-radius: 1rem; background: #fff8f508; cursor: pointer; text-align: left;
+      transition: transform .25s ease, background .25s ease;
+    }
+    .letter-button:hover { transform: translateY(-2px); background: #fff8f512; }
+    .envelope { display: grid; width: 2.7rem; height: 2.7rem; flex: 0 0 auto; place-items: center; border-radius: .8rem; background: #e99eae24; color: var(--rose-bright); }
+    .letter-button strong { display: block; font-family: var(--serif); font-size: 1.08rem; font-weight: 400; }
+    .letter-button small { color: var(--muted); }
+    .letter-button .arrow { margin-left: auto; color: var(--gold); }
+    .song-panel { display: grid; gap: 1.4rem; margin-top: 2rem; padding: 1.2rem; border: 1px solid var(--line); border-radius: 1.4rem; background: linear-gradient(145deg, #b37d8930, #fff8f507); }
+    .record-art { display: grid; min-height: 12rem; place-items: center; overflow: hidden; border-radius: 1rem; background: radial-gradient(circle, #f4c3c4 0 2%, #7a4964 3% 6%, #201522 7% 22%, #6f435b 23% 24%, #211522 25% 35%, transparent 36%), linear-gradient(135deg, #3f2941, #a66378); }
+    .record-art span { color: #fff; font-family: var(--serif); font-size: 3rem; opacity: .78; }
+    .song-info h3 { margin: .3rem 0; font-size: 1.55rem; }
+    .song-info p { color: var(--muted); font-size: .83rem; }
+    audio { width: 100%; margin-top: .5rem; accent-color: var(--rose); }
+    .audio-status { min-height: 1.4rem; color: var(--gold); font-size: .72rem; }
+    .lyrics { margin-top: .5rem; padding: .9rem; border-radius: .9rem; background: #160f1c88; }
+    .lyrics-heading { margin-bottom: .35rem; color: var(--gold); font-size: .66rem; letter-spacing: .16em; text-transform: uppercase; }
+    .lyrics summary { cursor: pointer; list-style: none; }
+    .lyrics summary::-webkit-details-marker { display: none; }
+    .lyrics summary::after { float: right; content: "+"; }
+    .lyrics[open] summary::after { content: "−"; }
+    .lyric-transcript { max-height: 70svh; overflow-y: auto; padding: .7rem .2rem .2rem 0; color: #d7c3ca; font: 1rem/1.7 var(--serif); white-space: pre-wrap; }
+    .lyric-line { margin: .3rem 0; color: #d7c3ca; font-family: var(--serif); font-size: 1rem; transition: color .3s, transform .3s; }
+    .lyric-line.active { color: var(--rose-bright); transform: translateX(4px); }
+
+    .uganda { background: linear-gradient(180deg, transparent, #9e536322 50%, transparent); }
+    .uganda-hero { position: relative; min-height: 19rem; margin: 2rem 0 1rem; overflow: hidden; border: 1px solid var(--line); border-radius: 1.3rem; background: linear-gradient(180deg, #8b607a 0%, #e6a980 59%, #367c83 60%, #23545b 100%); }
+    .uganda-hero::before { position: absolute; top: 13%; right: 15%; width: 3.5rem; height: 3.5rem; border-radius: 50%; background: #ffe6b4; box-shadow: 0 0 3rem #fff0c8; content: ""; }
+    .uganda-hills { position: absolute; bottom: 38%; left: -10%; width: 70%; height: 5rem; border-radius: 50% 50% 0 0; background: #315e55; transform: rotate(-7deg); }
+    .uganda-hills::after { position: absolute; right: -50%; bottom: -1rem; width: 90%; height: 5rem; border-radius: 50% 50% 0 0; background: #537354; content: ""; }
+    .uganda-hero-label { position: absolute; right: 1rem; bottom: 1rem; left: 1rem; z-index: 1; color: #fff8f1; font-family: var(--serif); font-size: 1.7rem; text-shadow: 0 2px 12px #17202a; }
+    .memory-grid { display: grid; gap: .85rem; margin-top: 1rem; }
+    .memory-card { min-height: 10rem; padding: 1rem; border: 1px solid var(--line); border-radius: 1rem; background: #fff8f508; }
+    .memory-card .tag { color: var(--gold); font-size: .65rem; letter-spacing: .15em; text-transform: uppercase; }
+    .memory-card h3 { margin: .4rem 0; font-size: 1.3rem; }
+    .memory-card p { margin: 0; color: var(--muted); font-size: .84rem; }
+    .photo-placeholder { display: grid; min-height: 9rem; margin-top: 1rem; place-items: center; border: 1px dashed #f3c7c555; border-radius: .85rem; background: linear-gradient(135deg, #e99eae12, #f0d4a008); color: #dec7d0; font-size: .75rem; text-align: center; }
+
+    .secret-row { display: grid; gap: .75rem; margin-top: 2rem; }
+    .secret-button { min-height: 3.5rem; border: 1px solid #f2bbc540; border-radius: 999px; background: #fff8f507; color: var(--rose-bright); cursor: pointer; transition: background .2s, transform .2s; }
+    .secret-button:hover { background: #ed9eae1e; transform: scale(1.015); }
+    .appreciation-box { margin-top: 2rem; padding: 1.5rem; border: 1px solid var(--line); border-radius: 1.2rem; background: linear-gradient(140deg, #e99eae18, #f0d4a009); }
+    .appreciation-box p { color: var(--muted); }
+    .appreciation-box p:last-child { margin-bottom: 0; }
+    .blessing { display: grid; gap: 1rem; margin-top: 1.4rem; }
+    .blessing span { display: flex; align-items: flex-start; gap: .8rem; color: #f1dfe2; font-size: .92rem; }
+    .blessing b { color: var(--gold); font-weight: 500; }
+    .finale { min-height: 90svh; display: grid; align-items: center; padding-block: 7rem; background: radial-gradient(ellipse at 50% 55%, #a3516938, transparent 55%); }
+    .final-heart { color: var(--rose-bright); font-size: 4rem; text-shadow: 0 0 3rem #ee9eae88; animation: heartBeat 2.3s ease-in-out infinite; }
+    .finale h2 { margin: .6rem auto 1rem; font-size: clamp(2.8rem, 11vw, 6.5rem); }
+    .finale p { max-width: 39rem; margin-inline: auto; color: #f1dfe2; }
+    .signature { margin-top: 1.8rem; color: var(--gold); font-family: var(--serif); font-size: 1.35rem; font-style: italic; }
+    footer { padding: 1.5rem 1rem 6rem; color: #bca7af; font-size: .72rem; text-align: center; }
+
+    .modal {
+      position: fixed; z-index: 50; inset: 0; display: grid; place-items: end center; padding: 1rem;
+      background: #09060cb8; opacity: 0; visibility: hidden; transition: opacity .25s, visibility .25s;
+    }
+    .modal.open { opacity: 1; visibility: visible; }
+    .modal-card {
+      position: relative; width: min(100%, 36rem); max-height: min(82svh, 42rem); overflow: auto;
+      padding: 1.6rem 1.35rem; border: 1px solid #f1c0c44a; border-radius: 1.35rem 1.35rem 1rem 1rem;
+      background: linear-gradient(155deg, #3b2637, #211522 70%); box-shadow: 0 25px 90px #0009;
+      transform: translateY(1.5rem); transition: transform .3s ease;
+    }
+    .modal.open .modal-card { transform: translateY(0); }
+    .modal-close { position: sticky; float: right; top: 0; display: grid; width: 2.6rem; height: 2.6rem; place-items: center; border: 1px solid var(--line); border-radius: 50%; background: #fff8f50c; cursor: pointer; }
+    .modal-card .eyebrow { margin-top: .5rem; }
+    .modal-card h2 { margin: .5rem 2.4rem 1rem 0; font-size: clamp(1.9rem, 7vw, 2.7rem); }
+    .modal-message { color: #f0dfe2; font-family: var(--serif); font-size: 1.12rem; line-height: 1.85; white-space: pre-line; }
+
+    [data-reveal] { opacity: 0; transform: translateY(22px); transition: opacity .7s ease, transform .7s ease; }
+    [data-reveal].visible { opacity: 1; transform: translateY(0); }
+    @keyframes breathe { 50% { transform: scale(1.04); opacity: .5; } }
+    @keyframes heartBeat { 0%, 100% { transform: scale(1); } 14% { transform: scale(1.11); } 28% { transform: scale(1); } 42% { transform: scale(1.07); } }
+    @keyframes drift { 0%, 100% { transform: translateY(0) rotate(-8deg); } 50% { transform: translateY(-1.3rem) rotate(8deg); } }
+
+    @media (min-width: 680px) {
+      .topbar { padding: 1rem 2.5rem; }
+      .nav-links { display: flex; }
+      .section { padding: 8rem 2rem; }
+      .hero { padding-inline: 2rem; }
+      .cards { grid-template-columns: repeat(3, 1fr); }
+      .timeline { grid-template-columns: repeat(2, 1fr); column-gap: 2.5rem; }
+      .timeline::before { left: 50%; }
+      .moment:nth-child(odd) { padding-right: 1.8rem; text-align: right; }
+      .moment:nth-child(odd)::before { left: auto; right: -.48rem; }
+      .moment:nth-child(even) { margin-top: 4.4rem; padding-left: 1.8rem; }
+      .moment:nth-child(even)::before { left: -.42rem; }
+      .letters-grid { grid-template-columns: repeat(2, 1fr); }
+      .song-panel { grid-template-columns: .85fr 1.15fr; align-items: center; padding: 1.5rem; }
+      .record-art { min-height: 18rem; }
+      .memory-grid { grid-template-columns: repeat(2, 1fr); }
+      .secret-row { grid-template-columns: repeat(3, 1fr); }
+      .blessing { grid-template-columns: repeat(2, 1fr); }
+      .modal { place-items: center; }
+      .modal-card { padding: 2.2rem; border-radius: 1.35rem; }
+    }
+    @media (min-width: 1000px) {
+      .memory-grid { grid-template-columns: repeat(3, 1fr); }
+      .uganda-hero { min-height: 24rem; }
+      .story-frame { min-height: 34rem; }
+      .window { width: 30%; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+      [data-reveal] { opacity: 1; transform: none; }
+    }
+
+    /* A more tactile, editorial scrapbook treatment. */
+    :root {
+      --ink: #f8efe9;
+      --muted: #d3c1b9;
+      --rose: #d68d82;
+      --rose-bright: #f0b5a9;
+      --gold: #d8b47b;
+      --plum: #251b1b;
+      --panel: rgba(67, 45, 39, .07);
+      --line: rgba(69, 48, 41, .18);
+      --serif: "Playfair Display", "Iowan Old Style", Georgia, serif;
+    }
+    body { background: #f1e7d9; color: #2b2020; }
+    body::before {
+      background:
+        radial-gradient(ellipse at 16% 18%, #d2a27a20, transparent 38rem),
+        radial-gradient(ellipse at 83% 75%, #a9545820, transparent 34rem),
+        #f1e7d9;
+    }
+    .topbar { color: #fff7f0; }
+    .topbar.scrolled { background: #f1e7d9ed; border-color: #57413a24; color: #2b2020; }
+    .topbar.scrolled .nav-links a { color: #655451; }
+    .topbar.scrolled .nav-links a:hover { color: #9c3d56; }
+    .brand span { color: #d68d82; }
+    .section { color: #2b2020; }
+    .section-intro { color: #655451; }
+    .eyebrow { color: #956544; }
+    .script { color: #a64f59; }
+    .hero {
+      min-height: max(47rem, 100svh);
+      color: #fff7f0;
+      background:
+        radial-gradient(ellipse at 78% 39%, #b26d6d48, transparent 31rem),
+        radial-gradient(ellipse at 14% 82%, #c38a5333, transparent 30rem),
+        linear-gradient(132deg, #21181a, #3c2528 53%, #20191b);
+    }
+    .hero::after {
+      position: absolute; inset: 0; pointer-events: none; content: "";
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.16'/%3E%3C/svg%3E");
+      opacity: .16; mix-blend-mode: soft-light;
+    }
+    .hero-inner { position: relative; z-index: 1; width: min(100%, 56rem); }
+    .hero h1 { font-size: clamp(3.35rem, 14vw, 8rem); line-height: .96; }
+    .hero h1 em { color: #e6aa9d; }
+    .hero-copy { max-width: 31rem; color: #efdfd6; }
+    .hero .eyebrow { color: #e6c494; }
+    .hero-note { color: #d8b9ac; }
+    .scroll-cue { color: #ddc9bd; }
+    .button { background: #e6b29e; border-color: #f4d0bd; color: #342223; box-shadow: 0 12px 34px #0e08072e; }
+    .button.ghost { border-color: #ffffff60; color: #fff7f0; }
+    .floating { color: #f3c6b4; }
+    .opening { color: #fff7f0; background: #21181a; }
+    .opening::before {
+      inset: 0; width: 100%; height: 100%; border: 0; border-radius: 0; animation: none;
+      background: linear-gradient(180deg, #1a101000 38%, #1a101055 57%, #1a1010e8 100%);
+    }
+    .opening::after { display: none; }
+    .opening .eyebrow { color: #e6c494; }
+    .opening p { color: #f3dfd5; }
+    .opening .eyebrow { margin-bottom: .35rem; font-size: .62rem; }
+    .opening h1 { display: none; }
+    .opening-content > p { display: none; }
+    .opening-heart { color: #e6aa9d; }
+    #beginning, #letters, #appreciation { background: #f1e7d9; }
+    #connection, #timeline, #song { background: #e8dacb; }
+    .story-frame {
+      min-height: 31rem; border: 0; border-radius: .25rem;
+      background:
+        radial-gradient(ellipse at 66% 55%, #c78c7750, transparent 24%),
+        radial-gradient(ellipse at 25% 35%, #b585a044, transparent 28%),
+        linear-gradient(145deg, #35272d, #211a20 67%, #513739);
+      box-shadow: 0 24px 70px #44302b2b;
+    }
+    .story-frame::before { top: 16%; right: 17%; width: 5rem; height: 5rem; background: #edcc9d; box-shadow: 0 0 7rem #edcc9d7d; }
+    .window { top: 11%; left: 8%; width: 42%; height: 49%; border-width: 5px; background: linear-gradient(180deg, #3a374d, #9f6471 65%, #dca07c); }
+    .room-floor { height: 27%; background: linear-gradient(180deg, #4a3339, #241d20); }
+    .person { bottom: 17%; left: 57%; transform: translateX(-50%) scale(1.13); }
+    .phone-glow { bottom: 26%; left: calc(57% + 1.15rem); }
+    .scene-caption { right: 1rem; left: 1rem; bottom: 1.1rem; padding: 1rem; background: #251a1acc; }
+    .scene-caption p { color: #fff3ea; font-family: var(--serif); font-size: 1.15rem; }
+    .scene-caption small { color: #e6c9b9; }
+    .night-window { position: absolute; inset: 0; background: radial-gradient(ellipse at 30% 20%, #8f657b60, transparent 22%), linear-gradient(140deg, #342631, #21191f 60%, #56353a); }
+    .phone-mock {
+      position: absolute; z-index: 1; top: 50%; left: 50%; width: min(12.5rem, 55vw); min-height: 20rem;
+      padding: .8rem; border: 1px solid #f7e9df65; border-radius: 1.4rem; background: #f1e7d9;
+      color: #38282b; box-shadow: 0 1.5rem 5rem #0a050a99, inset 0 0 0 4px #251b21;
+      transform: translate(-50%, -50%) rotate(-4deg);
+    }
+    .phone-speaker { width: 3rem; height: .22rem; margin: .15rem auto .7rem; border-radius: 1rem; background: #82716f; }
+    .phone-label { margin-bottom: .65rem; color: #71595b; font-size: .56rem; letter-spacing: .14em; text-align: center; text-transform: uppercase; }
+    .feed-photo { display: grid; height: 8rem; place-items: center; border-radius: .45rem; background: radial-gradient(circle at 50% 35%, #f0c4aa 0 13%, transparent 13.5%), linear-gradient(150deg, #8b6877, #bd8078 56%, #59404e); color: #fff4ea; font: 1.7rem var(--serif); }
+    .feed-caption { margin: .55rem 0 .1rem; color: #38282b; font: 1rem var(--serif); }
+    .feed-subcaption { margin: 0; color: #755e5e; font-size: .66rem; }
+    .feed-reply { position: absolute; right: -3.1rem; bottom: 3.2rem; width: 9rem; padding: .75rem; border: 1px solid #ffffff5c; border-radius: .8rem .8rem .8rem .15rem; background: #fff8f0; box-shadow: 0 1rem 2rem #10090c55; color: #38282b; font: .82rem/1.45 var(--serif); transform: rotate(5deg); }
+    .feed-reply span { display: block; margin-top: .35rem; color: #a64f59; font: .58rem var(--sans); letter-spacing: .1em; text-transform: uppercase; }
+    .scene-star { position: absolute; color: #f1d2b0; opacity: .8; }
+    .scene-star.one { top: 18%; left: 20%; font-size: 1.2rem; }
+    .scene-star.two { top: 30%; right: 16%; font-size: .8rem; }
+    .scene-star.three { bottom: 24%; left: 17%; font-size: .65rem; }
+    .fate-card { border: 1px solid #d5a28a; border-radius: .2rem; background: #f2e7d8; box-shadow: 0 18px 55px #44302b24; }
+    .fate-card strong { color: #9c3d56; }
+    .fate-card span { color: #655451; }
+    .path-line { background: linear-gradient(#aa6b62, transparent); }
+    .quote-block { color: #4a3534; border-color: #9e6d5f55; }
+    .card, .letter-button, .memory-card, .appreciation-box, .song-panel, .mvp {
+      border: 1px solid #76584b25; border-radius: .3rem; background: #f8f1e8;
+      box-shadow: 0 12px 34px #51382d0c;
+    }
+    .card { padding: 1.5rem; }
+    .card-icon, .envelope { color: #a64f59; }
+    .card p, .moment p, .memory-card p, .appreciation-box p { color: #655451; }
+    .mvp { background: #3a292a; color: #f8efe9; }
+    .mvp strong { color: #e6c494; }
+    .timeline::before { background: linear-gradient(#9b5b58, #9b5b5820); }
+    .moment::before { border-color: #a64f59; background: #f1e7d9; box-shadow: 0 0 1rem #a64f5940; }
+    .moment time { color: #956544; }
+    .timeline-note { border-color: #a64f59; color: #655451; }
+    .letter-button { min-height: 6rem; }
+    .letter-button:hover { background: #fffaf3; }
+    .letter-button strong { color: #392729; }
+    .letter-button small { color: #78635e; }
+    .envelope { background: #a64f5914; }
+    .record-art { background: radial-gradient(circle, #f3d9b4 0 2%, #a65c60 3% 6%, #241b20 7% 22%, #d2a27a 23% 24%, #241b20 25% 35%, transparent 36%), linear-gradient(135deg, #61393d, #bb806f); }
+    .song-panel { background: #f8f1e8; }
+    .song-info h3 { color: #392729; }
+    .song-info p { color: #655451; }
+    .lyrics { background: #392729; }
+    .lyrics-heading { color: #e6c494; }
+    .lyric-line { color: #e4d3c8; }
+    .lyric-line.active { color: #f0b5a9; }
+    .audio-status { color: #956544; }
+    .placeholder-note { color: #78635e; }
+    .uganda { color: #fff7f0; background: #29312d; }
+    .uganda .eyebrow { color: #dfc28f; }
+    .uganda h2, .uganda h3 { color: #fff4e8; }
+    .uganda .script { color: #e6aa9d; }
+    .uganda .section-intro { color: #e0d1c5; }
+    .uganda-hero { border: 0; border-radius: .2rem; min-height: 23rem; background: linear-gradient(180deg, #d29a78 0%, #efc48e 46%, #4f7566 47%, #294e4a 100%); }
+    .uganda-hero::before { background: #f4dba7; box-shadow: 0 0 5rem #f4dba780; }
+    .uganda-hills { background: #496b52; }
+    .uganda-hills::after { background: #71845d; }
+    .uganda-hero-label { font-size: clamp(1.8rem, 6vw, 3.2rem); }
+    .memory-card { min-height: 12rem; background: #f3e8d9; color: #2b2020; }
+    .memory-card h3 { color: #392729; }
+    .memory-card p { color: #655451; }
+    .memory-card .tag { color: #956544; }
+    .photo-placeholder { border-color: #926d573d; color: #705954; background: linear-gradient(135deg, #dbc5ac, #e8d9c6); }
+    .uganda .quote-block { border-color: #fff4e833; color: #f5e9dd; }
+    .secret-button { border-color: #95654480; color: #9c3d56; background: #f8f1e8; }
+    .secret-button:hover { background: #fffaf3; }
+    .appreciation-box { border-color: #8d5d4c3b; background: #f8f1e8; }
+    .blessing span { color: #493637; }
+    .blessing b { color: #9c3d56; }
+    .finale { color: #fff7f0; background: radial-gradient(ellipse at 50% 55%, #a3516938, transparent 55%), #241a1c; }
+    .finale .eyebrow { color: #e6c494; }
+    .finale .script { color: #e6aa9d; }
+    .finale p { color: #efdfd6; }
+    .final-heart { color: #e6aa9d; text-shadow: 0 0 3rem #ee9eae88; }
+    .signature { color: #e6c494; }
+    footer { background: #21181a; color: #d2bcb1; }
+    .music-dock { border-color: #fff4e83b; background: #271d20ed; }
+    .music-dock button { background: #e6b29e; }
+    .modal { background: #180f11c9; }
+    .modal-card { border-color: #f1c0c44a; background: linear-gradient(155deg, #493035, #261b1f 70%); }
+    .modal-card .eyebrow { color: #e6c494; }
+    .modal-message { color: #f0dfe2; }
+
+    @media (min-width: 760px) {
+      .hero-inner { text-align: left; }
+      .hero-copy { margin-left: 0; }
+      .hero-actions { justify-content: flex-start; }
+      .hero-note { margin-left: 0; }
+      .hero .eyebrow { letter-spacing: .24em; }
+      .hero { background-size: auto, auto, auto; }
+      .hero-inner { width: min(100%, 70rem); }
+      .hero-inner::before, .hero-inner::after { display: none; }
+      .hero-inner > * { max-width: 58%; }
+      .hero-photo {
+        position: absolute; top: 50%; right: 3rem; display: block; width: min(30vw, 20rem);
+        margin: 0; padding: .55rem .55rem 2.7rem; background: #f4e8d9;
+        box-shadow: 1rem 1.2rem 0 #f1e7d91a, 0 2rem 5rem #0c080988;
+        transform: translateY(-48%) rotate(4deg);
+      }
+      .hero-photo img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 35%; }
+      .hero-photo figcaption { position: absolute; right: .6rem; bottom: .55rem; left: .6rem; color: #493536; font: italic 1rem var(--serif); text-align: center; }
+    }
+    @media (max-width: 759px) {
+      .hero-inner::before, .hero-inner::after { display: none; }
+      .opening-video { object-position: center center; }
+      .hero-photo { display: block; width: min(48vw, 12rem); margin: 1.6rem auto 0; padding: .35rem .35rem 1.9rem; background: #f4e8d9; transform: rotate(3deg); box-shadow: 0 .8rem 2rem #10090c55; }
+      .hero-photo img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 35%; }
+      .hero-photo figcaption { position: absolute; right: .4rem; bottom: .35rem; left: .4rem; color: #493536; font: italic .72rem var(--serif); text-align: center; }
+      .hero { min-height: 100svh; padding-top: 6rem; padding-bottom: 5rem; }
+    }
+
+    /* Sci-fi love-letter atmosphere */
+    :root {
+      --sci-cyan: #62f1ff;
+      --sci-violet: #b39cff;
+      --sci-pink: #ff86d2;
+      --sci-deep: #090917;
+    }
+    body {
+      background: #070813;
+      color: #eef4ff;
+    }
+    body::after {
+      position: fixed; z-index: 40; inset: 0; content: "";
+      pointer-events: none;
+      background: repeating-linear-gradient(180deg, transparent 0 3px, rgba(98, 241, 255, .025) 3px 4px);
+      mix-blend-mode: screen;
+    }
+    .cosmic-field {
+      position: fixed; z-index: 0; inset: 0; overflow: hidden; pointer-events: none;
+      background:
+        radial-gradient(ellipse at 12% 18%, rgba(41, 207, 240, .17), transparent 38rem),
+        radial-gradient(ellipse at 86% 38%, rgba(132, 79, 220, .2), transparent 42rem),
+        radial-gradient(ellipse at 52% 94%, rgba(227, 58, 181, .11), transparent 36rem),
+        radial-gradient(circle at 12% 24%, rgba(98, 241, 255, .8) 0 1px, transparent 2px),
+        radial-gradient(circle at 72% 18%, rgba(255, 134, 210, .7) 0 1px, transparent 2px),
+        radial-gradient(circle at 88% 76%, rgba(179, 156, 255, .8) 0 1px, transparent 2px),
+        radial-gradient(circle at 34% 84%, rgba(98, 241, 255, .55) 0 1px, transparent 2px);
+      background-size: 180% 180%, 170% 170%, 190% 190%, 190px 190px, 240px 240px, 210px 210px, 280px 280px;
+      animation: cosmicDrift 32s linear infinite;
+      opacity: .88;
+    }
+    main, footer { position: relative; z-index: 1; }
+    .scroll-progress {
+      position: fixed; z-index: 99; top: 0; left: 0; height: 2px; width: 100%;
+      transform-origin: left; transform: scaleX(0);
+      background: linear-gradient(90deg, var(--sci-cyan), var(--sci-violet), var(--sci-pink));
+      box-shadow: 0 0 12px var(--sci-cyan);
+    }
+    .topbar.scrolled {
+      background: rgba(10, 10, 29, .82);
+      border-color: rgba(98, 241, 255, .14);
+      color: #f7fbff;
+      box-shadow: 0 10px 35px rgba(28, 20, 78, .12);
+    }
+    .topbar.scrolled .nav-links a { color: #c4e6e8; }
+    .topbar.scrolled .nav-links a:hover { color: var(--sci-cyan); text-shadow: 0 0 12px rgba(98, 241, 255, .8); }
+    .brand span { color: var(--sci-cyan) !important; text-shadow: 0 0 14px rgba(98, 241, 255, .55); }
+    .hero {
+      background:
+        radial-gradient(ellipse at 72% 39%, rgba(179, 156, 255, .32), transparent 31rem),
+        radial-gradient(ellipse at 18% 82%, rgba(98, 241, 255, .18), transparent 30rem),
+        linear-gradient(132deg, #090917, #17102c 53%, #221126);
+    }
+    .hero h1 em {
+      color: #d8d1ff;
+      text-shadow: 0 0 24px rgba(179, 156, 255, .38);
+    }
+    .hero .eyebrow { color: var(--sci-cyan); text-shadow: 0 0 12px rgba(98, 241, 255, .5); }
+    .hero-actions .button:not(.ghost) {
+      background: linear-gradient(100deg, #62f1ff, #b39cff);
+      border-color: rgba(255, 255, 255, .8);
+      box-shadow: 0 0 24px rgba(98, 241, 255, .22), 0 12px 34px #09091755;
+    }
+    .hero-actions .button.ghost { border-color: rgba(98, 241, 255, .45); color: #eafcff; }
+    .hero-photo {
+      border: 1px solid rgba(98, 241, 255, .55);
+      box-shadow: 0 0 0 8px rgba(98, 241, 255, .025), 1rem 1.2rem 0 rgba(179, 156, 255, .10), 0 2rem 5rem #090917cc;
+    }
+    .wax-seal {
+      border-color: var(--sci-cyan);
+      background: #312c69;
+      color: #eefdff;
+      box-shadow: 0 0 20px rgba(98, 241, 255, .55);
+    }
+    .section-intro { color: #b7c8dc; text-wrap: balance; }
+    .section { color: #eef4ff; }
+    .section:not(.hero):not(.uganda):not(.finale) { background: rgba(8, 10, 26, .63); }
+    .section:not(.hero):not(.uganda):not(.finale):nth-of-type(even) { background: rgba(13, 14, 36, .72); }
+    .script { color: var(--sci-cyan); text-shadow: 0 0 18px rgba(98, 241, 255, .2); }
+    .eyebrow { color: var(--sci-cyan); }
+    #replay { color: #eef4ff; background: rgba(8, 10, 26, .77); }
+    #replay .eyebrow { color: var(--sci-cyan); }
+    #replay .reel-hint { color: #b7c8dc; }
+    #replay .reel-note { color: #d3ddf2; }
+    #beginning, #letters, #appreciation, #connection, #timeline, #song {
+      background: rgba(8, 10, 26, .65);
+    }
+    .card, .letter-button, .memory-card, .appreciation-box, .song-panel, .mvp {
+      border-color: rgba(98, 241, 255, .18);
+      background: linear-gradient(145deg, rgba(20, 23, 52, .9), rgba(11, 13, 32, .88));
+      color: #eef4ff;
+      box-shadow: 0 14px 38px rgba(0, 0, 0, .24), inset 0 0 24px rgba(98, 241, 255, .025);
+    }
+    .card p, .moment p, .memory-card p, .appreciation-box p,
+    .section-intro, .letter-button small { color: #b7c8dc; }
+    .card h3, .memory-card h3, .letter-button strong, .song-info h3 { color: #f0edff; }
+    .moment time, .memory-card .tag, .timeline-note { color: #a9eaf4; }
+    .timeline-note { border-color: var(--sci-cyan); }
+    .mvp { background: linear-gradient(110deg, rgba(98, 241, 255, .12), rgba(179, 156, 255, .14)); }
+    .mvp strong { color: var(--sci-cyan); }
+    .memory-card { min-height: 12rem; }
+    .photo-placeholder {
+      border-color: rgba(98, 241, 255, .32);
+      background: linear-gradient(135deg, rgba(98, 241, 255, .06), rgba(179, 156, 255, .08));
+      color: #a9c5dc;
+    }
+    .reel-card {
+      border-color: rgba(98, 241, 255, .35);
+      box-shadow: 0 1rem 2rem rgba(0, 0, 0, .35), 0 0 22px rgba(98, 241, 255, .08);
+    }
+    .record-art { border: 1px solid rgba(98, 241, 255, .25); }
+    .song-panel { background: linear-gradient(145deg, rgba(20, 23, 52, .92), rgba(11, 13, 32, .9)); }
+    .song-info p, .placeholder-note { color: #b7c8dc; }
+    .lyrics { background: rgba(5, 7, 20, .8); }
+    .secret-button {
+      border-color: rgba(98, 241, 255, .32);
+      background: rgba(20, 23, 52, .9);
+      color: var(--sci-cyan);
+    }
+    .secret-button:hover { background: rgba(98, 241, 255, .12); }
+    .blessing span { color: #dce8f8; }
+    .blessing b { color: var(--sci-cyan); }
+    .quote-block { color: #dce8f8; border-color: rgba(98, 241, 255, .25); }
+    footer { background: rgba(5, 6, 18, .92); color: #a8bbd2; }
+    .hero-photo { background: #101329; }
+    .hero-photo figcaption { color: #dce8f8; }
+    .modal-card { border-color: rgba(98, 241, 255, .3); background: linear-gradient(155deg, #1a1b3d, #090917 78%); }
+    .card, .letter-button, .memory-card, .appreciation-box, .song-panel {
+      transition: transform .35s ease, border-color .35s ease, box-shadow .35s ease;
+    }
+    .card:hover, .letter-button:hover, .memory-card:hover, .appreciation-box:hover {
+      border-color: rgba(98, 241, 255, .65);
+      box-shadow: 0 16px 42px rgba(75, 85, 155, .16), inset 0 0 18px rgba(98, 241, 255, .025);
+      transform: translateY(-5px);
+    }
+    .card-icon, .envelope, .arrow { text-shadow: 0 0 14px rgba(98, 241, 255, .42); }
+    .moment::before {
+      border-color: var(--sci-cyan);
+      box-shadow: 0 0 16px rgba(98, 241, 255, .7);
+      animation: nodePulse 2.4s ease-in-out infinite;
+    }
+    .story-frame {
+      border: 1px solid rgba(98, 241, 255, .22);
+      box-shadow: 0 24px 70px rgba(43, 29, 87, .28), 0 0 38px rgba(98, 241, 255, .055);
+    }
+    .story-frame::after {
+      position: absolute; inset: 0; content: "";
+      border-radius: inherit;
+      background: linear-gradient(115deg, transparent 35%, rgba(98, 241, 255, .06) 50%, transparent 65%);
+      transform: translateX(-100%);
+      animation: holoSweep 7s ease-in-out infinite;
+      pointer-events: none;
+    }
+    .phone-mock { animation: phoneFloat 5s ease-in-out infinite; }
+    .record-art { animation: recordGlow 4s ease-in-out infinite; }
+    .uganda {
+      background:
+        radial-gradient(circle at 20% 20%, rgba(98, 241, 255, .10), transparent 20rem),
+        radial-gradient(circle at 80% 70%, rgba(179, 156, 255, .12), transparent 24rem),
+        #0d1824;
+    }
+    .uganda-hero {
+      border: 1px solid rgba(98, 241, 255, .28);
+      box-shadow: 0 0 35px rgba(98, 241, 255, .10);
+    }
+    .finale {
+      background:
+        radial-gradient(ellipse at 50% 55%, rgba(98, 241, 255, .16), transparent 22rem),
+        radial-gradient(ellipse at 50% 48%, rgba(179, 156, 255, .20), transparent 32rem),
+        #090917;
+    }
+    .final-heart { text-shadow: 0 0 28px rgba(98, 241, 255, .8), 0 0 60px rgba(179, 156, 255, .55); }
+    .signature {
+      color: #cdeff1;
+      text-shadow: 0 0 14px rgba(98, 241, 255, .32);
+    }
+    .signature span {
+      display: inline-block; margin-top: .35rem;
+      color: var(--sci-cyan); font-size: 1.55rem; letter-spacing: .16em;
+    }
+    .music-dock {
+      border-color: rgba(98, 241, 255, .42);
+      background: rgba(8, 10, 29, .88);
+      box-shadow: 0 10px 35px rgba(18, 12, 68, .24);
+    }
+    .music-dock button {
+      background: linear-gradient(135deg, var(--sci-cyan), var(--sci-violet));
+      box-shadow: 0 0 18px rgba(98, 241, 255, .42);
+    }
+    .opening::before {
+      background:
+        radial-gradient(circle at 50% 35%, rgba(98, 241, 255, .10), transparent 14rem),
+        linear-gradient(180deg, rgba(9, 9, 23, .05) 38%, rgba(9, 9, 23, .65) 72%, #090917 100%);
+    }
+    @keyframes cosmicDrift {
+      0% { background-position: 0 0, 0 0, 0 0, 0 0, 0 0, 0 0, 0 0; }
+      100% { background-position: 8% 12%, -10% 7%, 6% -8%, 190px 190px, -240px 240px, 210px -210px, -280px 280px; }
+    }
+    @keyframes nodePulse { 50% { transform: scale(1.18); box-shadow: 0 0 24px rgba(98, 241, 255, .95); } }
+    @keyframes holoSweep { 0%, 58% { transform: translateX(-100%); } 78%, 100% { transform: translateX(100%); } }
+    @keyframes phoneFloat { 50% { transform: translate(-50%, calc(-50% - 8px)) rotate(-2deg); } }
+    @keyframes recordGlow { 50% { box-shadow: inset 0 0 35px rgba(98, 241, 255, .18), 0 0 28px rgba(179, 156, 255, .10); } }
+    @media (prefers-reduced-motion: reduce) {
+      .cosmic-field, .story-frame::after, .phone-mock, .record-art, .moment::before { animation: none !important; }
+    }
+
+    .opening { background: #070813; }
+    .opening::before {
+      inset: 0; width: auto; aspect-ratio: auto; border: 0; border-radius: 0;
+      background: linear-gradient(180deg, rgba(7, 8, 19, .78), rgba(7, 8, 19, .72) 52%, rgba(7, 8, 19, .92) 100%);
+      animation: none;
+    }
+    .opening::after { display: none; }
+    .opening-video { filter: brightness(.5) saturate(.78); }
+    .opening-content { width: min(100%, 58rem); margin-inline: auto; padding: 1.5rem 1.25rem 2rem; }
+    .opening-content .eyebrow, .opening h1, .opening-content > p { display: block; }
+    .opening-content .eyebrow { color: var(--sci-cyan); text-shadow: 0 0 14px rgba(98, 241, 255, .4); }
+    .opening h1 { max-width: 52rem; margin-inline: auto; color: #f7f5ff; }
+    .opening-script { display: block; color: #c4c6ff; text-shadow: 0 0 24px rgba(179, 156, 255, .36); }
+    .opening-content > p:not(.eyebrow) { max-width: 38rem; margin-inline: auto; color: #e4e6f4; }
+    .opening-stills { display: flex; justify-content: center; gap: .8rem; margin: 0 auto 1.1rem; }
+    .opening-stills figure {
+      width: clamp(4.5rem, 12vw, 7rem); margin: 0; padding: .25rem;
+      border: 1px solid rgba(98, 241, 255, .42); background: rgba(8, 10, 29, .75);
+      box-shadow: 0 0 24px rgba(98, 241, 255, .12); transform: rotate(-3deg);
+    }
+    .opening-stills figure:nth-child(2) { transform: rotate(3deg) translateY(.5rem); }
+    .opening-stills img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+    .opening-stills figcaption { padding: .3rem .1rem .15rem; color: #dce8f8; font: italic .68rem var(--serif); }
+    @media (max-width: 600px) {
+      .opening-content { padding-inline: 1rem; }
+      .opening h1 { font-size: clamp(2.2rem, 11vw, 3.4rem); }
+      .opening-stills { margin-bottom: .8rem; }
+    }
+    .level-up { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid rgba(98, 241, 255, .18); }
+    .level-up-heading { max-width: 43rem; margin-inline: auto; text-align: center; }
+    .level-up-heading h3 { margin: .35rem 0 .65rem; color: #f0edff; font-size: clamp(2rem, 6vw, 3.2rem); }
+    .level-up-heading > p:last-child { margin-bottom: 0; color: #b7c8dc; }
+    .level-up-grid { display: grid; gap: 1.2rem; margin-top: 1.6rem; }
+    .level-up-card { position: relative; isolation: isolate; overflow: hidden; padding: 2px; border-radius: .9rem; }
+    .level-up-card::before {
+      position: absolute; z-index: 0; inset: -85%; content: "";
+      background: conic-gradient(from 0deg, #62f1ff, #b39cff 30%, #ff86d2 56%, #f0d4a0 78%, #62f1ff);
+      animation: levelUpOrbit 8s linear infinite;
+    }
+    .level-up-content { position: relative; z-index: 1; height: 100%; overflow: hidden; border-radius: .78rem; background: #0b0f20; }
+    .level-up-media { display: grid; min-height: 17rem; place-items: center; padding: .8rem; background: linear-gradient(145deg, #12162c, #080b17); }
+    .level-up-video { display: block; width: min(100%, 17rem); aspect-ratio: 9 / 16; object-fit: contain; background: #050713; box-shadow: 0 1rem 2rem rgba(0, 0, 0, .35); }
+    .level-up-caption { padding: 1rem 1.15rem 1.2rem; }
+    .level-up-label { color: #a9eaf4; font-size: .64rem; letter-spacing: .16em; text-transform: uppercase; }
+    .level-up-caption h4 { margin: .35rem 0 .4rem; color: #f0edff; font: 1.4rem/1.2 var(--serif); }
+    .level-up-caption p { margin: 0; color: #b7c8dc; font-size: .86rem; }
+    .level-up-closer { margin: 1.4rem 0 0; color: #dce8f8; font: italic 1.15rem/1.5 var(--serif); text-align: center; }
+    .reel-card.reel-portrait-video { display: grid; grid-template-rows: minmax(0, 1fr) auto; min-height: 29rem; background: #080b17; }
+    .reel-portrait-video::after { display: none; }
+    .reel-portrait-video-media { min-height: 0; overflow: hidden; background: radial-gradient(ellipse at 50% 35%, #392f54, #080b17 72%); }
+    .reel-portrait-video video { display: block; width: 100%; height: 100%; max-height: 22rem; object-fit: contain; background: #080b17; }
+    .reel-card.reel-portrait-video figcaption { position: relative; right: auto; bottom: auto; left: auto; padding: 1rem 1rem 1.2rem; background: linear-gradient(180deg, #12162c, #090c19); }
+    .video-preview { position: relative; display: grid; width: 100%; min-height: 22rem; place-items: center; overflow: hidden; padding: 0; border: 0; background: #080b17; color: #fff; cursor: pointer; }
+    .video-preview > video { display: block; pointer-events: none; }
+    .level-up-media > .video-preview { min-height: 17rem; }
+    .video-preview-play { position: absolute; z-index: 1; display: grid; width: 3.8rem; aspect-ratio: 1; place-items: center; padding-left: .2rem; border: 1px solid #fff9; border-radius: 50%; background: #1d171a88; color: #fff7f0; font-size: 1.1rem; backdrop-filter: blur(6px); pointer-events: none; transition: transform .2s ease, background .2s ease; }
+    .video-preview:hover .video-preview-play, .video-preview:focus-visible .video-preview-play { transform: scale(1.08); background: #1d171acc; }
+    .video-preview:focus-visible { outline: 2px solid var(--sci-cyan); outline-offset: -4px; }
+    .slide-gallery {
+      position: relative; margin: 2rem -1.25rem 0; overflow: hidden; padding: 1.3rem 0;
+      background: linear-gradient(110deg, rgba(98, 241, 255, .09), rgba(179, 156, 255, .16), rgba(255, 134, 210, .12), rgba(240, 212, 160, .13));
+      -webkit-mask-image: linear-gradient(90deg, transparent, #000 3%, #000 97%, transparent);
+      mask-image: linear-gradient(90deg, transparent, #000 3%, #000 97%, transparent);
+    }
+    .slide-track { display: flex; width: max-content; animation: favouriteSlideLoop 82s linear infinite; animation-play-state: paused; will-change: transform; }
+    .slide-group { display: flex; flex: 0 0 max-content; gap: 1rem; padding-right: 1rem; }
+    .slide-card { flex: 0 0 min(78vw, 17rem); aspect-ratio: 9 / 16; margin: 0; overflow: hidden; padding: .3rem; border-radius: .9rem; background: linear-gradient(135deg, #62f1ff, #b39cff 35%, #ff86d2 68%, #f0d4a0); box-shadow: 0 1.2rem 2.4rem rgba(5, 7, 19, .45); }
+    .slide-card img { display: block; width: 100%; height: 100%; border-radius: .65rem; background: #0b0f20; object-fit: contain; }
+    .slide-gallery.is-moving .slide-track { animation-play-state: running; }
+    .slide-gallery:hover .slide-track, .slide-gallery:focus-within .slide-track, .slide-gallery:active .slide-track { animation-play-state: paused; }
+    .slide-gallery:focus-visible { outline: 2px solid var(--sci-cyan); outline-offset: -3px; }
+    @keyframes favouriteSlideLoop { to { transform: translateX(-50%); } }
+    @media (prefers-reduced-motion: reduce) {
+      .slide-gallery { overflow-x: auto; -webkit-mask-image: none; mask-image: none; }
+      .slide-track { animation: none; transform: none; }
+      .slide-group[aria-hidden="true"] { display: none; }
+    }
+      .story-frame.first-hello-frame { min-height: 0; aspect-ratio: 16 / 9; background: #100d23; }
+      .story-frame.first-hello-frame::before, .story-frame.first-hello-frame::after { display: none; }
+      .first-hello-frame img { display: block; width: 100%; height: 100%; object-fit: contain; }
+    .travel-confession { max-width: 54rem; margin: 3rem auto 1.5rem; padding: 1.7rem 1rem; border-block: 1px solid rgba(98, 241, 255, .22); text-align: center; }
+    .travel-confession .eyebrow { margin-bottom: .85rem; color: var(--sci-cyan); }
+    .travel-confession blockquote { margin: 0; color: #dce8f8; font: italic 1.35rem/1.55 var(--serif); }
+    .travel-confession cite { display: block; margin-top: 1rem; color: #a9eaf4; font-size: .68rem; font-style: normal; letter-spacing: .15em; text-transform: uppercase; }
+    @media (min-width: 760px) {
+      .tiktok-replies-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .travel-confession blockquote { font-size: 1.7rem; }
+    }
+    .video-lightbox { position: fixed; inset: 0; width: min(94vw, 60rem); max-width: none; max-height: 92svh; margin: auto; padding: 3.5rem 1rem 1rem; overflow: visible; border: 1px solid rgba(98, 241, 255, .32); border-radius: 1rem; background: linear-gradient(145deg, #14172f, #080b17); color: #eef4ff; box-shadow: 0 1.5rem 5rem #000b; }
+    .video-lightbox::backdrop { background: rgba(3, 5, 12, .84); backdrop-filter: blur(8px); }
+    .video-lightbox > video { display: block; width: min(88vw, 56rem); height: min(78svh, 68rem); max-width: 100%; max-height: 78svh; margin: auto; object-fit: contain; background: #050713; }
+    .video-lightbox-close { position: absolute; z-index: 1; top: .65rem; right: .65rem; display: grid; width: 2.6rem; height: 2.6rem; place-items: center; border: 1px solid rgba(98, 241, 255, .4); border-radius: 50%; background: #10152a; color: #eef4ff; cursor: pointer; font-size: 1.2rem; }
+    @media (max-width: 600px) {
+      .video-lightbox { width: 100vw; height: 100svh; max-height: 100svh; padding: 3.5rem .6rem .8rem; border: 0; border-radius: 0; }
+      .video-lightbox > video { width: 88vw; height: 78svh; max-height: 78svh; }
+    }
+    @keyframes levelUpOrbit { to { transform: rotate(1turn); } }
+    @media (min-width: 760px) {
+      .level-up-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; }
+    }
+    @media (min-width: 1000px) {
+      .level-up-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .level-up-card::before { animation: none; }
+    }
+
+    :root {
+      --ink: #f6f0ee;
+      --muted: #d5c9c5;
+      --line: rgba(226, 216, 206, .17);
+      --sci-cyan: #83d2c4;
+      --sci-violet: #bf9cac;
+      --sci-pink: #e6a49b;
+      --sci-deep: #15191e;
+    }
+    body { background: #17191e; color: var(--ink); }
+    body::before {
+      background:
+        radial-gradient(ellipse at 12% 16%, rgba(223, 142, 131, .13), transparent 36rem),
+        radial-gradient(ellipse at 83% 30%, rgba(91, 174, 158, .13), transparent 40rem),
+        radial-gradient(ellipse at 55% 92%, rgba(220, 184, 132, .1), transparent 36rem),
+        linear-gradient(125deg, #171a20, #282126 42%, #182422 78%, #171a20);
+      background-size: 145% 145%, 150% 150%, 160% 160%, 300% 300%;
+      animation: ambientCanvas 34s ease-in-out infinite alternate;
+    }
+    body::after { display: none; }
+    .cosmic-field { opacity: .2; }
+    main { background: transparent; }
+    .section { padding: 3.75rem 1rem; background: transparent !important; }
+    .hero.section { min-height: 100svh; padding: 6.5rem 1rem 3rem; }
+    .finale.section { min-height: 82svh; padding: 5rem 1rem; }
+    .section-intro { margin-bottom: 1rem; }
+    .path-line { height: 1.6rem; }
+    .quote-block { margin-top: 2rem; }
+    .cards, .timeline, .letters-grid, .song-panel, .memory-reel { margin-top: 1.4rem; }
+    .topbar.scrolled { background: rgba(23, 26, 31, .82); border-color: var(--line); }
+    .card, .letter-button, .memory-card, .appreciation-box, .song-panel, .mvp {
+      border-color: var(--line);
+      background: rgba(31, 33, 37, .68);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, .2);
+      backdrop-filter: blur(12px);
+    }
+    .hero { background: transparent !important; }
+    .finale { background: transparent !important; }
+    footer { background: transparent; }
+    .opening { background: #17191e; }
+    .opening-video { filter: brightness(.58) saturate(.82); }
+    @keyframes ambientCanvas {
+      from { background-position: 0 0, 100% 0, 40% 100%, 0 50%; }
+      to { background-position: 100% 60%, 0 100%, 70% 0, 100% 50%; }
+    }
+    @media (min-width: 680px) {
+      .section { padding: 5rem 1.5rem; }
+      .hero.section { padding: 7rem 2rem 3.5rem; }
+      .finale.section { padding: 5.5rem 2rem; }
+    }
+    @media (min-width: 1000px) {
+      .section { padding: 5.5rem 2rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      body::before { animation: none; }
+      .cosmic-field { animation: none; }
+      .opening-video { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="cosmic-field" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <a class="skip-link" href="#main">Skip to the story</a>
+
+  <div class="opening" id="opening" aria-label="A birthday story for Forever5">
+    <video class="opening-video" id="openingVideo" muted loop playsinline webkit-playsinline preload="auto" poster="assets/forever5-portrait.jpeg" aria-hidden="true" tabindex="-1">
+      <source src="assets/opening.mp4" type="video/mp4">
+    </video>
+    <div class="opening-content">
+      <p class="eyebrow">THE MILES WE MADE · UGANDA, TOGETHER</p>
+      <h1>My favorite person <span class="opening-script">to tour this world with.</span></h1>
+      <p>Thank you for every flight, every new horizon, and every memory made side by side. Wherever we land, you make the world feel more like ours.</p>
+      <div class="opening-stills" aria-label="Two favorite portraits">
+        <figure><img src="assets/forever5-portrait.jpeg" alt="Forever5 smiling in a pink top"><figcaption>You, always</figcaption></figure>
+        <figure><img src="assets/forever5-birthday.png" alt="Forever5 celebrating her birthday"><figcaption>My favorite person</figcaption></figure>
+      </div>
+      <div class="opening-actions">
+        <button class="opening-audio" id="videoSound" type="button" aria-label="Turn opening video sound on" aria-pressed="false">♫ Sound off</button>
+        <button class="button" id="openStory" type="button">Come a little closer <span aria-hidden="true">→</span></button>
+      </div>
+      <span class="video-status visually-hidden" id="videoStatus" role="status"></span>
+    </div>
+  </div>
+
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#home" aria-label="Forever5, home">Forever<span>5</span></a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#beginning">Our beginning</a><a href="#replay">Little things</a><a href="#timeline">Memory lane</a><a href="#uganda">Uganda</a><a href="#letters">Love notes</a>
+    </nav>
+  </header>
+
+  <div class="music-dock" aria-label="Birthday song controls">
+    <button id="dockPlay" type="button" aria-label="Play Happy Birthday, Forever5">▶</button>
+    <span id="dockLabel">Happy Birthday<br>for Forever5</span>
+  </div>
+
+  <main id="main">
+    <section class="hero section" id="home">
+      <span class="floating float-one" aria-hidden="true">✿</span><span class="floating float-two" aria-hidden="true">♡</span><span class="floating float-three" aria-hidden="true">✧</span>
+      <div class="hero-inner" data-reveal>
+        <p class="eyebrow">For you, from KABS</p>
+        <h1>Happy birthday<em>to my forever.</em></h1>
+        <p class="hero-copy">I used to think the biggest moments would announce themselves. Ours began quietly: a name on a screen, a conversation I wanted to keep having, and the slow, startling realization that my heart had made room for you.</p>
+        <div class="hero-actions">
+          <a class="button" href="#beginning">Remember with me <span aria-hidden="true">↓</span></a>
+          <button class="button ghost" type="button" data-secret="If I could give you one thing today, it would be the chance to see yourself for one minute through my eyes: the person I admire, the person I miss, the person I keep choosing.">There’s something I need you to know <span aria-hidden="true">♡</span></button>
+        </div>
+        <p class="hero-note">A little archive of the ways you became home.</p>
+      </div>
+      <figure class="hero-photo">
+        <img src="assets/forever5-portrait.jpeg" alt="Forever5 smiling in a pink top">
+        <figcaption>That smile. Always.</figcaption>
+        <button class="wax-seal" type="button" data-letter="A letter from Kabs" data-message="My love,\n\nYou found it. I wanted to leave one letter outside the timeline—not because it matters less, but because some words feel truer when they’re discovered.\n\nYou were first a face in a TikTok live. Then your name became the one I hoped to see, your voice the one I wanted after a long day. Somewhere in the conversations, the games, the laughter, and all the times you stayed through the hard parts, you became my closest friend and the person my heart trusts.\n\nUganda gave me a thousand moments I keep: meeting Maya and Swab and your family, Chef Godwin’s meal, the beach and the swims, all the roads we took—and your laughter beside me. I came back with more than photos. I came back loving you, and the world you come from, even more.\n\nI can’t promise we’ll never have hard days. I can promise I’ll keep trying to meet you with honesty, tenderness, laughter, and the kind of love that shows up.\n\nOn your birthday, and all the days after: thank you for being you. I love you more than I can fit in this little letter.\n\nAll my love,\nKabs" aria-label="Open the hidden love letter from Kabs" title="A letter, sealed with love">K</button>
+      </figure>
+      <span class="scroll-cue">SCROLL SLOWLY · SOME THINGS DESERVE TO BE FELT</span>
+    </section>
+
+    <section class="section" id="beginning">
+      <div class="wrap">
+        <div class="center" data-reveal>
+          <p class="eyebrow">01 / The beginning</p>
+          <h2>It started with<br><span class="script">your name on a screen.</span></h2>
+          <p class="section-intro">TikTok was just somewhere to pass the time—until I found your live. I couldn’t have known that a face in a feed would become the person I’d want beside me for the real parts: the ordinary mornings, the hard days, the good news I couldn’t wait to tell someone.</p>
+        </div>
+        <figure class="story-frame first-hello-frame" data-reveal>
+          <img src="assets/first-hello-thousand-tomorrows.png" alt="Kabs and Forever5 together, with the caption: One scroll. One hello. A thousand little tomorrows.">
+        </figure>
+        <div class="path-line" aria-hidden="true"></div>
+        <div class="fate-card" data-reveal><strong>Then you became more than a name.</strong><span>The voice I looked for. The person I trusted. The one I wanted to tell everything.</span></div>
+        <div class="quote-block" data-reveal>“I didn’t fall in love in one perfect moment. I fell in love in all the little moments that kept making me choose one more conversation with you.”</div>
+      </div>
+    </section>
+
+    <section class="section" id="connection">
+      <div class="wrap">
+        <div data-reveal><p class="eyebrow">02 / The becoming</p><h2>Somewhere between<br><span class="script">the jokes and the late nights.</span></h2>
+          <p class="section-intro">We started with comments and conversations. Then I began to notice the small things: how your message could soften a hard day, how a game felt better when you were there, how I’d save a story just to tell you later. Friendship didn’t disappear when love arrived. It became its roots.</p></div>
+        <div class="cards">
+          <article class="card" data-reveal><span class="card-icon" aria-hidden="true">01</span><h3>We kept coming back</h3><p>One more live. One more game. One more talk after the day was supposed to be over. Without making a promise, we were building a place for each other to return to.</p></article>
+          <article class="card" data-reveal><span class="card-icon" aria-hidden="true">02</span><h3>You became my person</h3><p>The first person I wanted to tell. The familiar voice in a noisy day. The friend who could make me laugh, and the love who could sit with me when laughter wasn’t enough.</p></article>
+          <article class="card" data-reveal><span class="card-icon" aria-hidden="true">03</span><h3>We learned to show up</h3><p>Not perfectly. Honestly. Through wins, hard seasons, and games that mattered far too much, we kept finding ways to be in each other’s corner.</p></article>
+        </div>
+        <div class="mvp" data-reveal><strong>My MVP then. My MVP now.</strong><span>But my favorite win will always be the life we’ve shared beyond the game.</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="replay">
+      <div class="wrap">
+        <div class="replay-heading" data-reveal>
+          <div><p class="eyebrow">A little interlude · my camera roll favorites</p><h2>The things I<br><span class="script">keep replaying.</span></h2></div>
+          <p class="reel-hint">Swipe slowly. Stay on your favorite. <span aria-hidden="true">→</span></p>
+        </div>
+        <p class="section-intro" data-reveal>Not the posed version of you. The real you: the smile that gets there before the words, the dance you do when you forget anyone is watching, the laugh that makes me laugh too.</p>
+        <div class="memory-reel" role="list" aria-label="Favorite Forever5 photo and video memories" tabindex="0">
+          <figure class="reel-card" role="listitem" data-reveal>
+            <img src="assets/forever5-portrait.jpeg" alt="Forever5 smiling warmly">
+            <figcaption><span class="reel-tag">The one I never get tired of</span><strong>That smile.</strong><span>One look at it and the whole day feels a little easier.</span></figcaption>
+          </figure>
+          <figure class="reel-card reel-dance reel-portrait-video" role="listitem" data-reveal aria-label="Forever5's message about the family we hope to have">
+            <div class="reel-portrait-video-media">
+              <video muted playsinline preload="metadata" aria-label="Forever5 talking about Kabs being the father of her kids">
+                <source src="assets/kids.mp4" type="video/mp4">
+                Your browser does not support video playback.
+              </video>
+            </div>
+            <figcaption><span class="reel-tag">Your words, saved here</span><strong>“I can’t wait for you to be the father of my kids.”</strong></figcaption>
+          </figure>
+          <figure class="reel-card reel-laugh reel-portrait-video" role="listitem" data-reveal aria-label="Forever5's words: For you, my love, I will not stop loving you.">
+            <div class="reel-portrait-video-media">
+              <video muted playsinline preload="metadata" aria-label="Forever5's confession video">
+                <source src="assets/confesssion.mp4" type="video/mp4">
+                Your browser does not support video playback.
+              </video>
+            </div>
+            <figcaption><span class="reel-tag">Your words, saved here</span><strong>For you, my love.</strong><span>“I will not stop loving you.”</span></figcaption>
+          </figure>
+          <figure class="reel-card reel-welcome reel-portrait-video" role="listitem" data-reveal aria-label="Forever5's words: Yes, he can say that again. I am his new lover for life.">
+            <div class="reel-portrait-video-media">
+              <video muted playsinline preload="metadata" aria-label="Forever5's forever video">
+                <source src="assets/forever.mp4" type="video/mp4">
+                Your browser does not support video playback.
+              </video>
+            </div>
+            <figcaption><span class="reel-tag">Your words, saved here</span><strong>Yes, he can say that again.</strong><span>“I’m his new lover for life.”</span></figcaption>
+          </figure>
+          <figure class="reel-card reel-lion reel-portrait-video" role="listitem" data-reveal aria-label="Video memory of Forever5 being playful and funny">
+            <div class="reel-portrait-video-media">
+              <video muted playsinline preload="metadata" aria-label="Forever5 being playful and funny">
+                <source src="assets/lion.mp4" type="video/mp4">
+                Your browser does not support video playback.
+              </video>
+            </div>
+            <figcaption><span class="reel-tag">Your beautifully chaotic side</span><strong>How are you this funny and this pretty?</strong><span>You have me laughing at your wild side, then somehow look like the prettiest person in the room. I love every bit of you.</span></figcaption>
+          </figure>
+        </div>
+        <p class="reel-note" data-reveal>Your smile. Your aura. Your humor. Your generous heart. The way you show up. I love the whole person—not only the moments we capture, but the woman behind them.</p>
+      </div>
+    </section>
+
+    <section class="section" id="tiktok-replies" aria-labelledby="tiktok-replies-title">
+      <div class="wrap">
+        <div class="center" data-reveal>
+          <p class="eyebrow">On your TikTok posts</p>
+          <h2 id="tiktok-replies-title">My favourite replies<br><span class="script">to my comments.</span></h2>
+          <p class="section-intro">A little comment from me, a little piece of you back. I love having these moments to replay.</p>
+        </div>
+        <div class="memory-reel tiktok-replies-grid" role="list" aria-label="Forever5's TikTok replies to Kabs' comments" tabindex="0">
+          <figure class="reel-card reel-portrait-video" role="listitem" data-reveal aria-label="TikTok reply memory one">
+            <div class="reel-portrait-video-media">
+              <video muted playsinline preload="metadata" aria-label="TikTok reply from Forever5, memory one">
+                <source src="assets/love1.mp4" type="video/mp4">
+                Your browser does not support video playback.
+              </video>
+            </div>
+            <figcaption><span class="reel-tag">A comment from me</span><strong>Your reply, saved.</strong><span>One of my favourite little moments from your posts.</span></figcaption>
+          </figure>
+          <figure class="reel-card reel-portrait-video" role="listitem" data-reveal aria-label="TikTok reply memory two">
+            <div class="reel-portrait-video-media">
+              <video muted playsinline preload="metadata" aria-label="TikTok reply from Forever5, memory two">
+                <source src="assets/love2.mp4" type="video/mp4">
+                Your browser does not support video playback.
+              </video>
+            </div>
+            <figcaption><span class="reel-tag">Your name on my screen</span><strong>My favourite notification.</strong><span>Seeing you reply could brighten an ordinary day.</span></figcaption>
+          </figure>
+          <figure class="reel-card reel-portrait-video" role="listitem" data-reveal aria-label="TikTok reply memory three">
+            <div class="reel-portrait-video-media">
+              <video muted playsinline preload="metadata" aria-label="TikTok reply from Forever5, memory three">
+                <source src="assets/love3.mp4" type="video/mp4">
+                Your browser does not support video playback.
+              </video>
+            </div>
+            <figcaption><span class="reel-tag">A little piece of us</span><strong>A reply I keep replaying.</strong><span>Your words turned a small comment into a memory I still love.</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="favourite-slides" aria-labelledby="favourite-slides-title">
+      <div class="wrap">
+        <div class="center" data-reveal>
+          <p class="eyebrow">A little gallery of my favorite you</p>
+          <h2 id="favourite-slides-title">My favourite slides<br><span class="script">of you.</span></h2>
+        </div>
+        <div class="slide-gallery" role="region" aria-label="Favourite portrait slides of Forever5, moving sideways" tabindex="0">
+          <div class="slide-track">
+            <div class="slide-group">
+              <figure class="slide-card"><img src="assets/g2.png" alt="Forever5 smiling on a city street in a yellow top. A smile that turns streets into sunshine." loading="lazy" decoding="async"><figcaption class="visually-hidden">A smile that turns streets into sunshine.</figcaption></figure>
+              <figure class="slide-card"><img src="assets/g10.png" alt="Forever5 wearing a Uganda jersey. You wear joy so beautifully." loading="lazy" decoding="async"><figcaption class="visually-hidden">You wear joy so beautifully.</figcaption></figure>
+              <figure class="slide-card"><img src="assets/g9.png" alt="Forever5 in a white dress behind a decorative screen. Pure elegance, effortlessly you." loading="lazy" decoding="async"><figcaption class="visually-hidden">Pure elegance, effortlessly you.</figcaption></figure>
+              <figure class="slide-card"><img src="assets/g8.png" alt="Forever5 seated in a jewelry store. Soft power, beautiful soul." loading="lazy" decoding="async"><figcaption class="visually-hidden">Soft power, beautiful soul.</figcaption></figure>
+              <figure class="slide-card"><img src="assets/g7.png" alt="Forever5 standing by the water in a life jacket. Every adventure shines brighter with you." loading="lazy" decoding="async"><figcaption class="visually-hidden">Every adventure shines brighter with you.</figcaption></figure>
+              <figure class="slide-card"><img src="assets/g6.png" alt="Forever5 in a white dress beside a pool. Grace lives wherever you stand." loading="lazy" decoding="async"><figcaption class="visually-hidden">Grace lives wherever you stand.</figcaption></figure>
+              <figure class="slide-card"><img src="assets/g5.png" alt="Forever5 in a flowing white dress at golden hour. Golden hour was made for you." loading="lazy" decoding="async"><figcaption class="visually-hidden">Golden hour was made for you.</figcaption></figure>
+              <figure class="slide-card"><img src="assets/g4.png" alt="Forever5 in a flower-filled boat. Like a dream floating on roses." loading="lazy" decoding="async"><figcaption class="visually-hidden">Like a dream floating on roses.</figcaption></figure>
+              <figure class="slide-card"><img src="assets/g3.png" alt="Forever5 seated on a dock in a patterned outfit. You make quiet moments feel like art." loading="lazy" decoding="async"><figcaption class="visually-hidden">You make quiet moments feel like art.</figcaption></figure>
+            </div>
+            <div class="slide-group" aria-hidden="true">
+              <figure class="slide-card"><img src="assets/g2.png" alt="" loading="lazy" decoding="async"></figure>
+              <figure class="slide-card"><img src="assets/g10.png" alt="" loading="lazy" decoding="async"></figure>
+              <figure class="slide-card"><img src="assets/g9.png" alt="" loading="lazy" decoding="async"></figure>
+              <figure class="slide-card"><img src="assets/g8.png" alt="" loading="lazy" decoding="async"></figure>
+              <figure class="slide-card"><img src="assets/g7.png" alt="" loading="lazy" decoding="async"></figure>
+              <figure class="slide-card"><img src="assets/g6.png" alt="" loading="lazy" decoding="async"></figure>
+              <figure class="slide-card"><img src="assets/g5.png" alt="" loading="lazy" decoding="async"></figure>
+              <figure class="slide-card"><img src="assets/g4.png" alt="" loading="lazy" decoding="async"></figure>
+              <figure class="slide-card"><img src="assets/g3.png" alt="" loading="lazy" decoding="async"></figure>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="timeline">
+      <div class="wrap">
+        <div class="center" data-reveal><p class="eyebrow">03 / Evidence of us</p><h2>The years in<br><span class="script">little, irreplaceable pieces.</span></h2>
+          <p class="section-intro">A few mile-markers on a road that belongs to us. The dates can be filled in; the feeling is already here.</p></div>
+        <div class="timeline">
+          <article class="moment" data-reveal><time>Our first chapter</time><h3>The live I stayed for</h3><p>I came across you on TikTok. I left with a new name in my thoughts and no idea what that hello would set in motion.</p></article>
+          <article class="moment" data-reveal><time>The days that followed</time><h3>Strangers became my safe place</h3><p>More talks, more laughter, more reasons to check my phone. A friendship grew strong enough to hold something deeper.</p></article>
+          <article class="moment" data-reveal><time>2023 / 2024 · write in your date</time><h3>When we became “us”</h3><p>Somewhere in these years, we chose to call this love. Add your real anniversary here—the day deserves to be named.</p></article>
+          <article class="moment" data-reveal><time>Our everyday forever</time><h3>Lives, games & little rituals</h3><p>Cheering each other on, playing side by side, building a language of jokes and moments that only we could fully understand.</p></article>
+          <article class="moment" data-reveal><time>Through the hard parts, too</time><h3>Love that stayed present</h3><p>You were there for more than my good days. I hope you know I see what that cost you, and how much your care has meant.</p></article>
+          <article class="moment" data-reveal><time>The first time, face to face</time><h3>A screen could never hold all of you</h3><p>Then there was your real voice, your real laugh, the simple wonder of sharing the same place. Some moments make the distance disappear.</p></article>
+          <article class="moment" data-reveal><time>This year · Uganda</time><h3>Our worlds met</h3><p>Your TikTok family, Maya, Swab, your family, Chef Godwin’s meal, the beach, swimming, the trips, the laughter. I got to see more of the world you come from—and love you in it.</p></article>
+          <article class="moment" data-reveal><time>Your birthday · today</time><h3>A pause to celebrate you</h3><p>Today I get to say what the busy days sometimes swallow: knowing you is one of the great gifts of my life.</p></article>
+        </div>
+        <p class="timeline-note">Replace the year and anniversary date with your real ones. The timeline is meant to sound like you—not guess for you.</p>
+        <div class="level-up" aria-labelledby="level-up-title">
+          <div class="level-up-heading" data-reveal>
+            <p class="eyebrow">A little snapshot of us</p>
+            <h3 id="level-up-title">And so it goes.</h3>
+            <p>One moment we were growing side by side. The next, we were back to taking turns. Every level is sweeter because I get to share it with you.</p>
+          </div>
+          <div class="level-up-grid">
+            <article class="level-up-card" data-reveal>
+              <div class="level-up-content">
+                <div class="level-up-media">
+                  <video class="level-up-video" muted playsinline preload="metadata" aria-label="A memory of Kabs and Forever5 having the same following">
+                    <source src="assets/twin1.mp4" type="video/mp4">
+                    Your browser does not support video playback.
+                  </video>
+                </div>
+                <div class="level-up-caption">
+                  <span class="level-up-label">When our numbers matched</span>
+                  <h4>Growing side by side.</h4>
+                  <p>I still love remembering when you and I had the same following. It felt like a little milestone we reached together.</p>
+                </div>
+              </div>
+            </article>
+            <article class="level-up-card" data-reveal>
+              <div class="level-up-content">
+                <div class="level-up-media">
+                  <video class="level-up-video" muted playsinline preload="metadata" aria-label="Kabs leveling up on Forever5">
+                    <source src="assets/twin2.mp4" type="video/mp4">
+                    Your browser does not support video playback.
+                  </video>
+                </div>
+                <div class="level-up-caption">
+                  <span class="level-up-label">Still trying to impress you</span>
+                  <h4>I’m always leveling up on you.</h4>
+                  <p>A little friendly rivalry, a lot of love. No matter the score, you’ll always be my favorite person.</p>
+                </div>
+              </div>
+            </article>
+            <article class="level-up-card" data-reveal>
+              <div class="level-up-content">
+                <div class="level-up-media">
+                  <video class="level-up-video" muted playsinline preload="metadata" aria-label="Forever5 leveling up on Kabs">
+                    <source src="assets/twin3.mp4" type="video/mp4">
+                    Your browser does not support video playback.
+                  </video>
+                </div>
+                <div class="level-up-caption">
+                  <span class="level-up-label">Your turn to win</span>
+                  <h4>Now you’re leveling up on me.</h4>
+                  <p>I love watching you find your next level. Your wins will always be some of my favorite moments.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+          <p class="level-up-closer">You’re my favorite person to grow with, laugh with, and love.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="letters">
+      <div class="wrap">
+        <div class="center" data-reveal><p class="eyebrow">04 / The things I want you to know</p><h2>Open when you<br><span class="script">need to hear it.</span></h2><p class="section-intro">Some words are easier to keep in an envelope until the right moment. Open one whenever you need a reminder.</p></div>
+        <div class="letters-grid">
+          <button class="letter-button" type="button" data-letter="For every time you stayed" data-message="I know I don't always stop the day to say it, so let me say it here: I remember the times you checked on me, the times you made me laugh when my mind was heavy, and the times you stayed beside me without needing to fix anything. Your presence has mattered. You have mattered. Thank you for choosing to be here."><span class="envelope" aria-hidden="true">♡</span><span><strong>For every time you stayed</strong><small>I noticed, even when I forgot to say it.</small></span><span class="arrow" aria-hidden="true">↗</span></button>
+          <button class="letter-button" type="button" data-letter="When life got heavy" data-message="You have seen me in the easy seasons and the ones I struggled to explain. You kept showing up—in our talks, our lives, our games, in the little check-ins that said I wasn't on my own. I hope I have given you somewhere to rest, too. I want to keep being that person for you."><span class="envelope" aria-hidden="true">✧</span><span><strong>When life got heavy</strong><small>You made the hard days feel less lonely.</small></span><span class="arrow" aria-hidden="true">↗</span></button>
+          <button class="letter-button" type="button" data-letter="The first thing I noticed" data-message="Before I knew your whole story, I noticed the way you could hold a room and make people feel welcome. Then I got to know your humor, your tenderness, your strength. The more I learned, the more I wanted to stay—not because you were perfect, but because you were unmistakably you."><span class="envelope" aria-hidden="true">❀</span><span><strong>The first thing I noticed</strong><small>And all the reasons I kept looking closer.</small></span><span class="arrow" aria-hidden="true">↗</span></button>
+          <button class="letter-button" type="button" data-letter="Why it is still you" data-message="Because with you, love isn't only the big declaration. It's showing up after the exciting part is over. It's being teammates, friends, and each other's person through ordinary days and difficult ones. I don't need us to be perfect. I want us to keep being honest, keep laughing, and keep choosing each other with care."><span class="envelope" aria-hidden="true">♡</span><span><strong>Why it is still you</strong><small>The everyday choice is my favorite one.</small></span><span class="arrow" aria-hidden="true">↗</span></button>
+          <button class="letter-button" type="button" data-letter="What Uganda gave me" data-message="I got to meet Maya and Swab, share time with your family, taste Chef Godwin's special meal, and spend those days moving from one memory to the next—beach, water, swims, roads, laughter. But what I hold closest is that you let me be there with you. We came home; the feeling came with me."><span class="envelope" aria-hidden="true">✦</span><span><strong>What Uganda gave me</strong><small>A place, your people, and more of you.</small></span><span class="arrow" aria-hidden="true">↗</span></button>
+          <button class="letter-button" type="button" data-letter="For the year ahead" data-message="On your birthday, I hope you feel celebrated for the whole person you are—not just what you do for everyone else. May this year bring you health, laughter that surprises you, dreams that begin to open, and people who love you well. I hope I get to keep standing near you as it all unfolds. Happy birthday, my love."><span class="envelope" aria-hidden="true">☼</span><span><strong>For the year ahead</strong><small>My birthday wish, with all my heart.</small></span><span class="arrow" aria-hidden="true">↗</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="song">
+      <div class="wrap">
+        <div data-reveal><p class="eyebrow">05 / A birthday song for you</p><h2>Happy Birthday,<br><span class="script">Forever5.</span></h2><p class="section-intro">I made this song for you: for the way you found me, the years we’ve shared, and every beautiful mile still waiting for us.</p></div>
+        <div class="song-panel" data-reveal>
+          <div class="record-art" aria-hidden="true"><span>♫</span></div>
+          <div class="song-info">
+            <p class="eyebrow">Written for Forever5 · from Kabs</p><h3>“Happy Birthday, Forever5”</h3>
+            <p>Every verse is a thank-you for the person who made my world feel more like home.</p>
+            <audio id="songPlayer" controls preload="metadata" aria-label="Happy Birthday, Forever5, by Kabs">
+              <source src="assets/happy-birthday-forever5.mp3" type="audio/mpeg">
+              Your browser does not support audio playback.
+            </audio>
+            <div class="audio-status" id="audioStatus" role="status">The birthday song is ready to play.</div>
+            <details class="lyrics">
+              <summary class="lyrics-heading">Read the lyrics</summary>
+              <div class="lyric-transcript">
+[Spoken Intro – Intimate Male Voice, Soft Piano]
+
+How do you put years of memories into a song?
+How do you thank someone for healing parts of you
+They never knew were broken?
+
+I could give you flowers,
+But flowers eventually fade.
+So tonight, I'll give you something
+That has always known your name…
+
+My heart.
+
+[Verse 1]
+
+You came into my life without a warning,
+Like a little light before the morning,
+Just a name appearing on my screen,
+Never knowing what that name would mean.
+
+Somewhere between the laughter and the calls,
+You found your way beyond my guarded walls,
+You saw the man behind the smiling face,
+And gave his restless heart a resting place.
+
+[Pre-Chorus]
+
+Through every season, every high and low,
+You touched my heart in ways you'll never know,
+And if I've never found the words to say,
+Let my heart speak for me today.
+
+[Chorus – Emotional]
+
+Happy Birthday, Forever5,
+I'm so grateful that our worlds collided,
+Of all the souls beneath this endless sky,
+I'm thankful that yours found mine.
+
+If my heart could speak tonight,
+It would thank you for a thousand little things,
+For being there through every season of my life,
+For loving me beyond what the world could see.
+
+Happy Birthday, my love,
+May life be as gentle to you,
+As your presence has been to me.
+
+[Verse 2 – Soulful]
+
+Remember all those never-ending nights?
+The games we played beneath the TikTok lights?
+Through every battle, every victory,
+You were always there believing in me.
+
+My biggest MVP beyond the game,
+Beyond the gifts, the numbers and the fame,
+And when your world needed someone too,
+There was nowhere else I'd rather be than beside you.
+
+We weren't perfect, neither was the road,
+Sometimes we carried things we never showed,
+But through the silence, laughter and the tears,
+Look at all the love we've built throughout these years.
+
+[Chorus – Sweeping Strings]
+
+Happy Birthday, Forever5,
+I'm so grateful that our worlds collided,
+Of all the souls beneath this endless sky,
+I'm thankful that yours found mine.
+
+[Verse 3 – Nostalgic African Soul]
+
+Then came the days we used to dream about,
+When distance finally lost its power somehow,
+Uganda gave us memories we could hold,
+More precious than a thousand pieces of gold.
+
+With Maya, Swab and our family near,
+We made the kind of memories time cannot erase,
+Chef Godwin's table, the laughter we shared,
+The simple happiness of having you there.
+
+The swimming, the journeys, the beautiful shores,
+The adventures that left us wishing for more,
+And when it was finally time to say goodbye,
+I carried every moment deep inside.
+
+[Spoken Breakdown – Almost Crying]
+
+Sometimes I wish I could gather
+Every version of you.
+
+The one who laughed with me.
+The one who stood beside me.
+The one who was hurting,
+But still showed up for me.
+
+I'd hold them all…
+And tell each one…
+
+Thank you.
+
+[Bridge – Powerful Emotional Build]
+
+But today, my love, forget about me,
+Today is about the woman you've grown to be,
+Even without me, you would still be a star,
+Never forget how beautiful you are.
+
+May every silent prayer you've ever made,
+Find its answer in the coming days,
+May the love you've given everyone,
+Return to you a million times.
+
+May your eyes shed tears of joy instead of pain,
+May you always find the strength to dream again,
+May God protect your heart wherever you go,
+And give you blessings greater than you'll ever know.
+
+[Emotional Pause]
+
+You deserve a beautiful life.
+Not just today…
+Every single day.
+
+[Afrobeats Drop – Joyful Celebration]
+
+More life, my love!
+More blessings from above!
+More laughter, more dreams,
+More beautiful things!
+
+Forever5, shine your light!
+This is your moment, this is your night!
+Let every heart and voice unite,
+Happy Birthday, Forever5!
+
+Dance away the tears of yesterday,
+Let happiness carry your heart away,
+From every soul you've touched in life,
+We're celebrating you tonight!
+
+[Choir – Call and Response]
+
+More life! (More life!)
+More love! (More love!)
+More blessings! (More blessings!)
+Happy Birthday, Forever5!
+
+[Final Chorus – Grand Orchestra and Choir]
+
+Happy Birthday, Forever5,
+If only you could see yourself through my eyes,
+You'd understand why, after all this time,
+Your little name still moves this heart of mine.
+
+If my heart could speak tonight,
+It would whisper what no song could ever do,
+That among the greatest blessings in my life,
+One of the most beautiful was finding you.
+
+[Spoken Outro – Soft Piano]
+
+Last year, I sang about how we found each other.
+
+This year, I sing about everything we've become.
+
+Sometimes I wonder how different my life would be
+If I had never met you.
+
+I'm glad I'll never have to know.
+
+My biggest MVP.
+My best friend.
+My girlfriend.
+My beautiful, unexpected blessing.
+
+When the music stops,
+When the candles go out,
+When everybody goes home…
+
+Remember that you are loved.
+
+Not because it's your birthday.
+Not because of what you do for anyone.
+
+But simply…
+Because you are you.
+
+[Whisper]
+
+I love you.
+
+Happy Birthday, my Forever5.
+
+[Emotional Piano Fade]
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section uganda" id="uganda">
+      <div class="wrap">
+        <div class="quote-block" data-reveal>“I went back to my life. But I came back carrying a little more of yours—and loving you more for letting me see it.”</div>
+        <div class="travel-confession" data-reveal>
+          <p class="eyebrow">My favorite travel companion</p>
+          <blockquote>Of all the places this world could take me, my favorite part is getting there with you. You make unfamiliar roads feel like stories waiting for us, and every beautiful view better because I get to share it with you. You’re the best travel buddy I could ever wish for: my hand to hold on the long way, my favorite person in every photograph, and the one who makes anywhere feel more like home. Wherever we go next, I want to find it with you.</blockquote>
+          <cite>Kabs</cite>
+        </div>
+        <div class="memory-reel travel-reel" role="list" aria-label="Travel memories with Forever5" tabindex="0">
+          <figure class="reel-card" role="listitem" data-reveal>
+            <img src="assets/travel2.png" alt="Forever5 leading Kabs by the hand on a trip">
+            <figcaption><span class="reel-tag">The way you lead me</span><strong>Hand in hand, anywhere.</strong><span>Every new place feels right when I’m walking beside you.</span></figcaption>
+          </figure>
+          <figure class="reel-card" role="listitem" data-reveal>
+            <img src="assets/travel-selfie.jpg" alt="Kabs and Forever5 sharing a quiet moment together while traveling">
+            <figcaption><span class="reel-tag">My favorite company</span><strong>Just us, somewhere new.</strong><span>The view is lovely. Having you beside me is the part I keep.</span></figcaption>
+          </figure>
+          <figure class="reel-card" role="listitem" data-reveal>
+            <img src="assets/travel3.jpeg" alt="Forever5 enjoying a quiet moment on a flight">
+            <figcaption><span class="reel-tag">Somewhere between here and there</span><strong>My favorite window seat.</strong><span>Even the miles feel softer when I know I’m going with you.</span></figcaption>
+          </figure>
+          <figure class="reel-card reel-portrait-video" role="listitem" data-reveal aria-label="Travel video memory from last year">
+            <div class="reel-portrait-video-media">
+              <video muted playsinline preload="metadata" aria-label="Travel memories from last year">
+                <source src="assets/birthday-last-year.mp4" type="video/mp4">
+                Your browser does not support video playback.
+              </video>
+            </div>
+            <figcaption><span class="reel-tag">A year I’ll keep close</span><strong>Every mile, more us.</strong><span>My favorite journeys are the ones I get to share with you.</span></figcaption>
+          </figure>
+          <figure class="reel-card reel-portrait-video" role="listitem" data-reveal aria-label="Travel video memory with Forever5">
+            <div class="reel-portrait-video-media">
+              <video muted playsinline preload="metadata" aria-label="A travel memory with Forever5">
+                <source src="assets/travel.mp4" type="video/mp4">
+                Your browser does not support video playback.
+              </video>
+            </div>
+            <figcaption><span class="reel-tag">Wherever we go next</span><strong>I want to go with you.</strong><span>You’re my favorite person to see the world with, every time.</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="appreciation">
+      <div class="wrap">
+        <div class="center" data-reveal><p class="eyebrow">07 / The part I never want you to doubt</p><h2>I don’t just love you.<br><span class="script">I see you.</span></h2><p class="section-intro">I see what you give, what you carry, and the care you offer even when nobody asks you to. I hope you feel seen in return.</p></div>
+        <div class="appreciation-box" data-reveal>
+          <p>You have been my cheerleader in the highs and my gentle reminder that I’m not alone in the lows. You showed up in our games, our lives, our talks, and all the ordinary days in between.</p>
+          <p>You are not only someone I love; you are someone I respect, admire, and thank God for. I hope you feel cared for with the same tenderness you have given me.</p>
+          <div class="blessing"><span>✦ <b>May you feel celebrated</b>—not only today, but in the little moments all year.</span><span>✧ <b>May your dreams find room</b> to grow, and your heart stay light.</span><span>♡ <b>May good people and good things</b> keep finding their way to you.</span><span>☼ <b>May we keep making memories</b> with honesty, joy, and love.</span></div>
+        </div>
+        <div class="center" style="margin-top:3rem" data-reveal><p class="eyebrow">A few tiny truths</p><h3>Tap one. I saved these for you.</h3></div>
+        <div class="secret-row">
+          <button class="secret-button" type="button" data-secret="Your laugh has a way of finding me, even on a day when nothing else can. That is one of my favorite kinds of magic.">Tap for a secret ♡</button>
+          <button class="secret-button" type="button" data-secret="If I could revisit one ordinary moment with you, I would. The ordinary ones are where I keep finding how much I love us.">Open this little truth ✧</button>
+          <button class="secret-button" type="button" data-secret="The best part of the Uganda trip wasn't a place on a map. It was being beside you while we made it ours.">A hidden memory ❀</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section finale" id="birthday">
+      <div class="wrap center" data-reveal>
+        <div class="final-heart" aria-hidden="true">♥</div>
+        <p class="eyebrow">One last thing, my love</p>
+        <h2>Happy Birthday,<br><span class="script">Forever5.</span></h2>
+        <p>Thank you for every moment, every memory, every season. You let me into your days and into the world of people you love. You stood with me when life was bright and when I didn't have the right words. I carry our first conversations, the sound of your laughter, and Uganda’s sunlit days as proof that a life can become more beautiful than you expected.</p>
+        <p>On your birthday, I hope love finds you from every direction. May this year be gentle with your heart, generous with its joy, and full of reasons to be proud of the woman you are becoming. I hope I get to keep learning you, laughing with you, and earning the privilege of standing beside you.</p>
+        <p class="script">I love you—not only for the memories we have, but for the life still waiting for us to make.</p>
+        <div class="signature">From one hello to all the days still ahead.<br>Happy birthday, my love. Always in your corner.<br><span>KABS</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>Made with love by KABS, for Forever5 <span aria-hidden="true">♡</span> · P.S. KABS left one last letter tucked near the beginning. Look for the little wax seal.</footer>
+
+  <dialog class="video-lightbox" id="videoLightbox" aria-label="Memory video player">
+    <button class="video-lightbox-close" id="closeVideoLightbox" type="button" aria-label="Close video">×</button>
+    <video id="videoLightboxPlayer" controls playsinline preload="none" aria-label="Selected memory video"></video>
+  </dialog>
+
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-card">
+      <button class="modal-close" id="closeModal" type="button" aria-label="Close note">×</button>
+      <p class="eyebrow">A note for you</p><h2 id="modalTitle"></h2><p class="modal-message" id="modalMessage"></p>
+    </div>
+  </div>
+
+  <script>
+    const opening = document.getElementById("opening");
+    const openStory = document.getElementById("openStory");
+    const openingVideo = document.getElementById("openingVideo");
+    const videoSound = document.getElementById("videoSound");
+    const videoStatus = document.getElementById("videoStatus");
+    const modal = document.getElementById("modal");
+    const modalTitle = document.getElementById("modalTitle");
+    const modalMessage = document.getElementById("modalMessage");
+    const closeModal = document.getElementById("closeModal");
+    const audio = document.getElementById("songPlayer");
+    const audioStatus = document.getElementById("audioStatus");
+    const dockPlay = document.getElementById("dockPlay");
+    const dockLabel = document.getElementById("dockLabel");
+    const scrollProgress = document.getElementById("scrollProgress");
+    let returnFocus = null;
+
+    function showVideoStatus(message) {
+      videoStatus.textContent = message;
+      videoStatus.classList.add("visible");
+    }
+
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      openingVideo.pause();
+      showVideoStatus("Still image shown because reduced motion is enabled.");
+    } else {
+      openingVideo.play().catch(() => {
+        showVideoStatus("Her portrait will stay here if video playback is unavailable.");
+      });
+    }
+    openingVideo.addEventListener("error", () => {
+      videoSound.disabled = true;
+      showVideoStatus("Video unavailable; showing her portrait instead.");
+    });
+    window.setTimeout(() => {
+      if (openingVideo.networkState === HTMLMediaElement.NETWORK_NO_SOURCE) {
+        showVideoStatus("For video playback, open this page with VS Code Live Server. Her portrait remains as a fallback.");
+      }
+    }, 3000);
+    videoSound.addEventListener("click", async () => {
+      openingVideo.muted = !openingVideo.muted;
+      if (!openingVideo.muted && openingVideo.paused) {
+        try {
+          await openingVideo.play();
+        } catch {
+          openingVideo.muted = true;
+          showVideoStatus("Sound could not start. Tap the button again to retry.");
+        }
+      }
+      const muted = openingVideo.muted;
+      videoSound.textContent = muted ? "♫ Sound off" : "♫ Sound on";
+      videoSound.setAttribute("aria-label", muted ? "Turn opening video sound on" : "Mute opening video");
+      videoSound.setAttribute("aria-pressed", String(!muted));
+    });
+    openStory.addEventListener("click", () => {
+      openingVideo.pause();
+      opening.classList.add("is-gone");
+      document.getElementById("home").scrollIntoView({ behavior: "smooth" });
+    });
+
+    function showNote(title, message) {
+      returnFocus = document.activeElement;
+      modalTitle.textContent = title;
+      modalMessage.textContent = message.replaceAll("\\n", "\n");
+      modal.classList.add("open");
+      modal.setAttribute("aria-hidden", "false");
+      document.body.style.overflow = "hidden";
+      closeModal.focus();
+    }
+    function hideNote() {
+      modal.classList.remove("open");
+      modal.setAttribute("aria-hidden", "true");
+      document.body.style.overflow = "";
+      if (returnFocus) returnFocus.focus();
+    }
+
+    document.querySelectorAll("[data-letter]").forEach((button) => {
+      button.addEventListener("click", () => showNote(button.dataset.letter, button.dataset.message));
+    });
+    document.querySelectorAll("[data-secret]").forEach((button) => {
+      button.addEventListener("click", () => showNote("Just for you", button.dataset.secret));
+    });
+    closeModal.addEventListener("click", hideNote);
+    modal.addEventListener("click", (event) => {
+      if (event.target === modal) hideNote();
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && modal.classList.contains("open")) hideNote();
+    });
+
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll("[data-reveal]").forEach((element) => revealObserver.observe(element));
+
+    const favouriteSlideGallery = document.querySelector(".slide-gallery");
+    if (favouriteSlideGallery && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      const favouriteSlideObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          favouriteSlideGallery.classList.toggle("is-moving", entry.isIntersecting);
+        });
+      }, { threshold: 0.01 });
+      favouriteSlideObserver.observe(favouriteSlideGallery);
+    }
+
+    const videoLightbox = document.getElementById("videoLightbox");
+    const videoLightboxPlayer = document.getElementById("videoLightboxPlayer");
+    const closeVideoLightbox = document.getElementById("closeVideoLightbox");
+    document.querySelectorAll(".memory-reel video, .level-up-grid video").forEach((video) => {
+      const label = video.getAttribute("aria-label") || "video memory";
+      const preview = document.createElement("button");
+      preview.className = "video-preview";
+      preview.type = "button";
+      preview.setAttribute("aria-label", `Play ${label}`);
+      const playIcon = document.createElement("span");
+      playIcon.className = "video-preview-play";
+      playIcon.setAttribute("aria-hidden", "true");
+      playIcon.textContent = "▶";
+      video.controls = false;
+      video.muted = true;
+      video.loop = false;
+      video.removeAttribute("poster");
+      video.setAttribute("aria-hidden", "true");
+      video.preload = "metadata";
+      video.replaceWith(preview);
+      preview.append(video, playIcon);
+
+      const showPreviewFrame = () => {
+        if (!Number.isFinite(video.duration) || video.duration <= 0) return;
+        video.addEventListener("seeked", () => {
+          video.pause();
+          preview.classList.add("is-ready");
+        }, { once: true });
+        video.currentTime = Math.min(.35, video.duration / 4);
+      };
+      video.addEventListener("loadedmetadata", showPreviewFrame, { once: true });
+      video.addEventListener("error", () => preview.classList.add("is-unavailable"), { once: true });
+      if (video.readyState >= 1) showPreviewFrame();
+
+      preview.addEventListener("click", () => {
+        const source = video.querySelector("source");
+        if (!source) return;
+        videoLightboxPlayer.src = source.src;
+        videoLightbox.setAttribute("aria-label", label);
+        videoLightbox.showModal();
+        videoLightboxPlayer.play().catch(() => {});
+        closeVideoLightbox.focus();
+      });
+    });
+    closeVideoLightbox.addEventListener("click", () => videoLightbox.close());
+    videoLightbox.addEventListener("click", (event) => {
+      if (event.target === videoLightbox) videoLightbox.close();
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && videoLightbox.open) videoLightbox.close();
+    });
+    videoLightbox.addEventListener("close", () => {
+      videoLightboxPlayer.pause();
+      videoLightboxPlayer.removeAttribute("src");
+      videoLightboxPlayer.load();
+    });
+
+    const topbar = document.getElementById("topbar");
+    window.addEventListener("scroll", () => {
+      topbar.classList.toggle("scrolled", window.scrollY > 24);
+      const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = scrollable > 0 ? window.scrollY / scrollable : 0;
+      scrollProgress.style.transform = `scaleX(${Math.min(1, Math.max(0, progress))})`;
+    }, { passive: true });
+
+    async function toggleAudio() {
+      if (audio.paused) {
+        try {
+          await audio.play();
+          audioStatus.textContent = "Now playing Happy Birthday, Forever5.";
+        } catch {
+          audioStatus.textContent = "Playback could not start. Try pressing play again.";
+        }
+      } else {
+        audio.pause();
+      }
+    }
+    dockPlay.addEventListener("click", toggleAudio);
+    audio.addEventListener("play", () => {
+      dockPlay.textContent = "Ⅱ";
+      dockPlay.setAttribute("aria-label", "Pause Happy Birthday, Forever5");
+      dockLabel.innerHTML = "Now playing<br>Happy Birthday";
+    });
+    audio.addEventListener("pause", () => {
+      dockPlay.textContent = "▶";
+      dockPlay.setAttribute("aria-label", "Play Happy Birthday, Forever5");
+      dockLabel.innerHTML = "Happy Birthday<br>for Forever5";
+    });
+    audio.addEventListener("error", () => {
+      audioStatus.textContent = "The birthday song could not be loaded.";
+    });
+  </script>
+</body>
+</html>
